@@ -1,0 +1,130 @@
+[
+  {"id": "arrows", "name": "Arrow symbols", "groups": [
+    {"name": "Basic", "symbols": "← ↑ → ↓ ↔ ↕ ↖ ↗ ↘ ↙"},
+    {"name": "Double", "symbols": "⇐ ⇑ ⇒ ⇓ ⇔ ⇕ ⇖ ⇗ ⇘ ⇙ ⇚ ⇛"},
+    {"name": "Long", "symbols": "⟵ ⟶ ⟷ ⟸ ⟹ ⟺"},
+    {"name": "Curved", "symbols": "↩ ↪ ↶ ↷ ⤴ ⤵ ↺ ↻ ⟲ ⟳ ⇄ ⇅ ⇆ ⇵"},
+    {"name": "Heavy", "symbols": "➔ ➘ ➙ ➚ ➛ ➜ ➝ ➞ ➟ ➠ ➡ ➢ ➣ ➤ ➥ ➦ ➧ ➨ ➩ ➪ ➫ ➬ ➭ ➮ ➯ ➱ ➲ ➳ ➴ ➵ ➶ ➷ ➸ ➹ ➺ ➻ ➼ ➽ ➾"},
+    {"name": "Triangle", "symbols": "▲ ► ▼ ◄ △ ▷ ▽ ◁ ▴ ▸ ▾ ◂ ⏫ ⏬ ⏩ ⏪"}
+  ]},
+  {"id": "stars", "name": "Star symbols", "groups": [
+    {"name": "Stars", "symbols": "★ ☆ ✦ ✧ ✩ ✪ ✫ ✬ ✭ ✮ ✯ ✰ ⋆ ✡ ⍟ ✶ ✷ ✸ ✹ ✺"},
+    {"name": "Sparkles", "symbols": "⁂ ⁎ ⁑ ✱ ✲ ✳ ✴ ✵ ❇ ❈ ❉ ❊ ❋ ✻ ✼ ✽ ❄ ❅ ❆"},
+    {"name": "Emoji", "symbols": "⭐ 🌟 ✨ 💫 🌠"}
+  ]},
+  {"id": "hearts", "name": "Heart symbols", "groups": [
+    {"name": "Text style", "symbols": "♥ ♡ ❤ ❥ ❣ ❦ ❧ ღ"},
+    {"name": "Emoji", "symbols": "❤️ 🧡 💛 💚 💙 💜 🤎 🖤 🤍 🩷 🩵 🩶 💔 ❤️‍🔥 ❤️‍🩹 ❣️ 💕 💞 💓 💗 💖 💘 💝 💟 🫶"}
+  ]},
+  {"id": "check-marks", "name": "Check mark symbols", "groups": [
+    {"name": "Check marks", "symbols": "✓ ✔ ☑ √ ✅"},
+    {"name": "Crosses", "symbols": "✗ ✘ ☒ ✕ ✖ ❌ ❎ ⓧ ⊗ ⊠"},
+    {"name": "Boxes", "symbols": "☐ □ ■ ▢ ▣ ◻ ◼"}
+  ]},
+  {"id": "math", "name": "Math symbols", "groups": [
+    {"name": "Basic", "symbols": "+ − × ÷ ± ∓ = ≠ ≈ ≡ < > ≤ ≥ ≪ ≫ ∝"},
+    {"name": "Advanced", "symbols": "√ ∛ ∜ ∑ ∏ ∫ ∬ ∮ ∂ ∆ ∇ ∞"},
+    {"name": "Sets", "symbols": "∈ ∉ ∋ ⊂ ⊃ ⊆ ⊇ ∪ ∩ ∅ ∀ ∃ ∄ ¬ ∧ ∨ ⊕ ⊗ ∴ ∵"},
+    {"name": "Geometry", "symbols": "° ′ ″ ∠ ∟ ⊥ ∥ △ □ ○ ⌀ π"},
+    {"name": "Fractions", "symbols": "½ ⅓ ⅔ ¼ ¾ ⅕ ⅖ ⅗ ⅘ ⅙ ⅚ ⅛ ⅜ ⅝ ⅞ % ‰ ‱"}
+  ]},
+  {"id": "numbers", "name": "Number symbols", "groups": [
+    {"name": "Circled", "symbols": "① ② ③ ④ ⑤ ⑥ ⑦ ⑧ ⑨ ⑩ ⑪ ⑫ ⑬ ⑭ ⑮ ⑯ ⑰ ⑱ ⑲ ⑳"},
+    {"name": "Negative circled", "symbols": "❶ ❷ ❸ ❹ ❺ ❻ ❼ ❽ ❾ ❿ ⓫ ⓬ ⓭ ⓮ ⓯ ⓰ ⓱ ⓲ ⓳ ⓴"},
+    {"name": "Parenthesized", "symbols": "⑴ ⑵ ⑶ ⑷ ⑸ ⑹ ⑺ ⑻ ⑼ ⑽"},
+    {"name": "Roman", "symbols": "Ⅰ Ⅱ Ⅲ Ⅳ Ⅴ Ⅵ Ⅶ Ⅷ Ⅸ Ⅹ Ⅺ Ⅻ ⅰ ⅱ ⅲ ⅳ ⅴ ⅵ ⅶ ⅷ ⅸ ⅹ ⅺ ⅻ"},
+    {"name": "Superscript and subscript", "symbols": "⁰ ¹ ² ³ ⁴ ⁵ ⁶ ⁷ ⁸ ⁹ ₀ ₁ ₂ ₃ ₄ ₅ ₆ ₇ ₈ ₉"},
+    {"name": "Full width", "symbols": "０ １ ２ ３ ４ ５ ６ ７ ８ ９"}
+  ]},
+  {"id": "bullets", "name": "Bullet point symbols", "groups": [
+    {"name": "Bullets", "symbols": "• ‣ ◦ ⁃ ∙ · ● ○ ◉ ◎ ◌ ◍ ⦿ ⦾"},
+    {"name": "Squares", "symbols": "■ □ ▪ ▫ ◆ ◇ ❖ ◈"},
+    {"name": "Pointers", "symbols": "► ▸ ▹ ➢ ➣ ➤ ✓ ✔ ※ ⁕"}
+  ]},
+  {"id": "music", "name": "Music symbols", "groups": [
+    {"name": "Notes", "symbols": "♩ ♪ ♫ ♬ ♭ ♮ ♯ 𝄞 𝄢 𝄡 𝄪 𝄫 𝄐"},
+    {"name": "Emoji", "symbols": "🎵 🎶 🎼 🎤 🎧 🎸 🎹 🎷 🎺 🥁 🎻"}
+  ]},
+  {"id": "currency", "name": "Currency symbols", "groups": [
+    {"name": "Major currencies", "symbols": "$ € £ ¥ ₩ ₹ ₽ ₺ ₫ ₱ ฿ ₪ ₴ ₦ ₸ ₿ ¢"},
+    {"name": "More", "symbols": "₡ ₲ ₵ ₭ ₮ ₼ ₾ ₠ ₣ ₤ ₥ ₧ ₨ ₯ ₰ ₳ ₶ ₷ ﷼ 元 円 圓"}
+  ]},
+  {"id": "brackets", "name": "Bracket symbols", "groups": [
+    {"name": "CJK", "symbols": "「 」 『 』 【 】 《 》 〈 〉 〔 〕 〖 〗 〘 〙 〚 〛"},
+    {"name": "Latin", "symbols": "( ) [ ] { } ⟨ ⟩ ⟦ ⟧ ⦃ ⦄ ‹ › « »"},
+    {"name": "Quotes", "symbols": "“ ” ‘ ’ „ ‚ ‟ ‛ ″ 〝 〞 ＂"}
+  ]},
+  {"id": "greek", "name": "Greek letters", "groups": [
+    {"name": "Uppercase", "symbols": "Α Β Γ Δ Ε Ζ Η Θ Ι Κ Λ Μ Ν Ξ Ο Π Ρ Σ Τ Υ Φ Χ Ψ Ω"},
+    {"name": "Lowercase", "symbols": "α β γ δ ε ζ η θ ι κ λ μ ν ξ ο π ρ σ ς τ υ φ χ ψ ω"},
+    {"name": "Variants", "symbols": "ϑ ϕ ϖ ϰ ϱ ϵ"}
+  ]},
+  {"id": "quotation-marks", "name": "Quotation marks", "groups": [
+    {"name": "Double", "symbols": "“ ” „ ‟ \" ＂ « » ❝ ❞ 〝 〞 〟"},
+    {"name": "Single", "symbols": "‘ ’ ‚ ‛ ' ＇ ‹ › ❛ ❜ ` ´ ′"},
+    {"name": "CJK", "symbols": "「 」 『 』 ﹁ ﹂ ﹃ ﹄ 《 》 〈 〉"}
+  ]},
+  {"id": "punctuation", "name": "Punctuation marks", "groups": [
+    {"name": "Basic", "symbols": ". , : ; ! ? … · ‥"},
+    {"name": "Question", "symbols": "¿ ¡ ‽ ⁇ ⁈ ⁉ ❓ ❔ ❕ ❗"},
+    {"name": "Dash", "symbols": "- ‐ ‑ ‒ – — ― _ ~ 〜"},
+    {"name": "Full width", "symbols": "， 。 、 ； ： ？ ！ ～ ﹏"},
+    {"name": "Marks", "symbols": "§ ¶ † ‡ ※ ‖ ¦ | / \\ & @ # * % ‰"},
+    {"name": "Rare and other scripts", "symbols": "⸮ ؟ ، ؛ । ॥"}
+  ]},
+  {"id": "triangles", "name": "Triangle symbols", "groups": [
+    {"name": "Solid", "symbols": "▲ ▼ ◀ ▶ ▴ ▾ ◂ ▸ ◢ ◣ ◤ ◥ ⏶ ⏷ ⏴ ⏵"},
+    {"name": "Outline", "symbols": "△ ▽ ◁ ▷ ▵ ▿ ◃ ▹ ∆ ∇ ⊿ ◸ ◹ ◺ ◿"},
+    {"name": "Special", "symbols": "◬ ◭ ◮ ⟁ ⧊ ⧋ ⊳ ⊲ ⊴ ⊵ ⚠"},
+    {"name": "Emoji", "symbols": "🔺 🔻 🔼 🔽 ⚠️ 📐"}
+  ]},
+  {"id": "squares", "name": "Square symbols", "groups": [
+    {"name": "Solid", "symbols": "■ ▪ ◾ ◼ ⬛ ▮ ▬ ▰ ▖ ▗ ▘ ▝ ▙ ▛ ▜ ▟ █"},
+    {"name": "Outline", "symbols": "□ ▫ ◽ ◻ ⬜ ▢ ▭ ▯ ▱ ⊡ ⊞ ⊟ ⊠"},
+    {"name": "Patterned", "symbols": "▣ ▤ ▥ ▦ ▧ ▨ ▩ ◧ ◨ ◩ ◪ ◫ ⬒ ⬓ ◰ ◱ ◲ ◳"},
+    {"name": "Shading", "symbols": "░ ▒ ▓ ▁ ▂ ▃ ▄ ▅ ▆ ▇ ▉ ▊ ▋ ▌ ▍ ▎ ▏"},
+    {"name": "Emoji", "symbols": "🟥 🟧 🟨 🟩 🟦 🟪 🟫 🔲 🔳 🔶 🔷"}
+  ]},
+  {"id": "circles", "name": "Circle symbols", "groups": [
+    {"name": "Solid", "symbols": "● • ∙ ⚫ ⬤ ◉ ◎ ⦿ ⚬"},
+    {"name": "Outline", "symbols": "○ ◯ ⚪ ◌ ◦ ⭘ ❍ ⊙ ⊚ ⦾"},
+    {"name": "Half", "symbols": "◐ ◑ ◒ ◓ ◔ ◕ ◖ ◗ ◴ ◵ ◶ ◷ ◍"},
+    {"name": "Operators", "symbols": "⊕ ⊖ ⊗ ⊘ ⊛ ⊜ ⦸ ⌀ ∅"},
+    {"name": "Emoji", "symbols": "🔴 🟠 🟡 🟢 🔵 🟣 🟤 🔘 ⭕"}
+  ]},
+  {"id": "lines", "name": "Line symbols", "groups": [
+    {"name": "Horizontal", "symbols": "─ ━ — ― ⎯ ﹘ – ‒ ー ＿ _ ‾ ¯ ┄ ┅ ┈ ┉ ╌ ╍ ═"},
+    {"name": "Vertical", "symbols": "│ ┃ | ｜ ∣ ‖ ║ ┆ ┇ ┊ ┋ ╎ ╏ ⎸ ⎹"},
+    {"name": "Box drawing", "symbols": "┌ ┐ └ ┘ ├ ┤ ┬ ┴ ┼ ┏ ┓ ┗ ┛ ┣ ┫ ┳ ┻ ╋ ╔ ╗ ╚ ╝ ╠ ╣ ╦ ╩ ╬ ╭ ╮ ╯ ╰"},
+    {"name": "Diagonal", "symbols": "╱ ╲ ╳ / \\ ⟋ ⟍ ⁄ ∕"}
+  ]},
+  {"id": "gender", "name": "Gender symbols", "groups": [
+    {"name": "Basic", "symbols": "♂ ♀ ⚥ ⚢ ⚣ ⚤"},
+    {"name": "More", "symbols": "⚦ ⚧ ⚨ ⚩ ⚲ ⚪ ☿"},
+    {"name": "Emoji", "symbols": "♂️ ♀️ ⚧️ 🚹 🚺 🚻 👨 👩 👦 👧 🧑 👫 👬 👭 🏳️‍🌈 🏳️‍⚧️"}
+  ]},
+  {"id": "zodiac", "name": "Zodiac symbols", "groups": [
+    {"name": "Signs", "symbols": "♈ ♉ ♊ ♋ ♌ ♍ ♎ ♏ ♐ ♑ ♒ ♓ ⛎"},
+    {"name": "Text style", "symbols": "♈︎ ♉︎ ♊︎ ♋︎ ♌︎ ♍︎ ♎︎ ♏︎ ♐︎ ♑︎ ♒︎ ♓︎"},
+    {"name": "Planets", "symbols": "☉ ☽ ☾ ☿ ♀ ⊕ ♂ ♃ ♄ ♅ ♆ ♇"},
+    {"name": "Chinese zodiac", "symbols": "🐭 🐮 🐯 🐰 🐲 🐍 🐴 🐑 🐵 🐔 🐶 🐷"}
+  ]},
+  {"id": "flowers", "name": "Flower symbols", "groups": [
+    {"name": "Text style", "symbols": "✿ ❀ ❁ ✾ ✽ ❃ ❊ ❋ ✻ ✼ ❉ ⚘ ☘ ☙ ❦ ❧ ꕥ 𑁍"},
+    {"name": "Emoji", "symbols": "🌸 🌹 🌺 🌻 🌼 🌷 🪷 🪻 🥀 💐 🏵️ 💮"},
+    {"name": "Leaves", "symbols": "🌱 🌿 ☘️ 🍀 🍃 🍂 🍁 🌾 🌵 🌳 🌴 🌲"}
+  ]},
+  {"id": "crosses", "name": "Cross symbols", "groups": [
+    {"name": "Latin", "symbols": "✝ ✞ ✟ † ‡ ☦ ☨ ☩ ♰ ♱"},
+    {"name": "Greek", "symbols": "✚ ✙ ✛ ✜ ✠ ➕ ⊹ ✢ ✣ ✤ ✥"},
+    {"name": "Faith", "symbols": "☪ ✡ ☸ ☯ 🕉 ☮ ☬ 🛐"},
+    {"name": "Medical", "symbols": "⛑️ 🏥 🚑 ⚕"}
+  ]},
+  {"id": "japanese-letters", "name": "Japanese letters", "groups": [
+    {"name": "Hiragana", "symbols": "あ い う え お か き く け こ さ し す せ そ た ち つ て と な に ぬ ね の は ひ ふ へ ほ ま み む め も や ゆ よ ら り る れ ろ わ を ん"},
+    {"name": "Katakana", "symbols": "ア イ ウ エ オ カ キ ク ケ コ サ シ ス セ ソ タ チ ツ テ ト ナ ニ ヌ ネ ノ ハ ヒ フ ヘ ホ マ ミ ム メ モ ヤ ユ ヨ ラ リ ル レ ロ ワ ヲ ン"},
+    {"name": "Voiced", "symbols": "が ぎ ぐ げ ご ざ じ ず ぜ ぞ だ ぢ づ で ど ば び ぶ べ ぼ ぱ ぴ ぷ ぺ ぽ ガ ギ グ ゲ ゴ ザ ジ ズ ゼ ゾ ダ ヂ ヅ デ ド バ ビ ブ ベ ボ パ ピ プ ペ ポ ヴ"},
+    {"name": "Small", "symbols": "ぁ ぃ ぅ ぇ ぉ っ ゃ ゅ ょ ゎ ァ ィ ゥ ェ ォ ッ ャ ュ ョ ヮ ー ゛ ゜"},
+    {"name": "Marks", "symbols": "「 」 『 』 【 】 ・ 、 。 〜 々 〆 〒 ※ ♪"}
+  ]}
+]
