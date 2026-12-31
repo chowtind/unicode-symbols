@@ -1,0 +1,51 @@
+{
+  "language": "Tiếng Việt",
+  "title": "Ký hiệu Unicode",
+  "intro": "Bảng các ký hiệu Unicode hay dùng nhất, chia thành 22 nhóm. Mỗi ký hiệu có tên chính thức, điểm mã, thực thể HTML, cách viết trong CSS và JavaScript, cùng mã Alt trên Windows nếu có.",
+  "click": "Trên GitHub không thể bấm để sao chép ô trong bảng. Muốn bấm là sao chép, hãy dùng {site}. Danh sách này được làm cho trang đó.",
+  "columns": [
+    "Nhóm",
+    "Số ký hiệu",
+    "Ví dụ",
+    "Bấm để sao chép"
+  ],
+  "open": "Mở",
+  "names": "Tên trong bảng là tên chính thức của Unicode bằng tiếng Anh.",
+  "data": "Tệp dữ liệu",
+  "files": [
+    "mỗi ký hiệu một mục",
+    "cùng nội dung, dùng cho bảng tính",
+    "danh sách gốc được phân loại thủ công"
+  ],
+  "codes": "Cách dùng các mã",
+  "html": "HTML: dán thực thể, ví dụ {html}.",
+  "css": "CSS: {css}. Thêm một dấu cách sau mã nếu phía sau là chữ hoặc số.",
+  "js": "JavaScript: {js}.",
+  "windows": "Windows: bật Num Lock, giữ Alt rồi gõ số trên bàn phím số. Mã bắt đầu bằng 0 dùng Windows-1252, các mã khác dùng bảng mã 437, tức hệ thống tiếng Anh (Mỹ).",
+  "mac": "Mac: nhấn Control + Command + Phím cách rồi tìm theo tên.",
+  "license": "Giấy phép",
+  "categories": {
+    "arrows": "Ký hiệu mũi tên",
+    "stars": "Ký hiệu ngôi sao",
+    "hearts": "Ký hiệu trái tim",
+    "check-marks": "Dấu tích",
+    "math": "Ký hiệu toán học",
+    "numbers": "Ký tự số",
+    "bullets": "Dấu chấm đầu dòng",
+    "music": "Ký hiệu âm nhạc",
+    "currency": "Ký hiệu tiền tệ",
+    "brackets": "Dấu ngoặc",
+    "greek": "Chữ cái Hy Lạp",
+    "quotation-marks": "Dấu ngoặc kép",
+    "punctuation": "Dấu câu",
+    "triangles": "Icon tam giác",
+    "squares": "Icon hình vuông",
+    "circles": "Icon hình tròn",
+    "lines": "Đường gạch ngang",
+    "gender": "Ký hiệu nam nữ",
+    "zodiac": "Ký hiệu cung hoàng đạo",
+    "flowers": "Kí tự hoa",
+    "crosses": "Ký hiệu thánh giá",
+    "japanese-letters": "Chữ Nhật"
+  }
+}

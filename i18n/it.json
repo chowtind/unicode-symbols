@@ -1,0 +1,51 @@
+{
+  "language": "Italiano",
+  "title": "Simboli Unicode",
+  "intro": "Tabelle dei simboli Unicode più usati, divisi in 22 categorie. Per ogni simbolo ci sono il nome ufficiale, il punto di codice, l’entità HTML, la notazione CSS e JavaScript e, se esiste, il codice Alt di Windows.",
+  "click": "Su GitHub non si può copiare una cella con un clic. Per copiare i simboli con un clic usa {site}, il sito per cui è nato questo elenco.",
+  "columns": [
+    "Categoria",
+    "Simboli",
+    "Esempi",
+    "Copia con un clic"
+  ],
+  "open": "Apri",
+  "names": "I nomi nelle tabelle sono quelli ufficiali di Unicode, in inglese.",
+  "data": "File di dati",
+  "files": [
+    "un oggetto per simbolo",
+    "le stesse righe per i fogli di calcolo",
+    "l’elenco di partenza, ordinato a mano"
+  ],
+  "codes": "Come usare i codici",
+  "html": "HTML: incolla l’entità, per esempio {html}.",
+  "css": "CSS: {css}. Aggiungi uno spazio dopo il codice se segue una lettera o una cifra.",
+  "js": "JavaScript: {js}.",
+  "windows": "Windows: con Bloc Num attivo, tieni premuto Alt e digita il numero sul tastierino numerico. I codici che iniziano con 0 usano Windows-1252, gli altri la tabella codici 437, quella di un sistema in inglese (Stati Uniti).",
+  "mac": "Mac: premi Control + Comando + Spazio e cerca per nome.",
+  "license": "Licenza",
+  "categories": {
+    "arrows": "Simboli frecce",
+    "stars": "Simboli stella",
+    "hearts": "Simboli cuore",
+    "check-marks": "Simboli spunta",
+    "math": "Simboli matematici",
+    "numbers": "Simboli numeri",
+    "bullets": "Simboli elenco puntato",
+    "music": "Simboli musicali",
+    "currency": "Simboli di valuta",
+    "brackets": "Simboli parentesi",
+    "greek": "Lettere greche",
+    "quotation-marks": "Virgolette",
+    "punctuation": "Segni di punteggiatura",
+    "triangles": "Simboli triangolo",
+    "squares": "Simboli quadrati",
+    "circles": "Simboli cerchio",
+    "lines": "Simboli trattino e linee",
+    "gender": "Simboli maschio e femmina",
+    "zodiac": "Simboli zodiacali",
+    "flowers": "Simboli fiore",
+    "crosses": "Simboli croce",
+    "japanese-letters": "Lettere giapponesi"
+  }
+}

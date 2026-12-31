@@ -1,0 +1,51 @@
+{
+  "language": "Bahasa Indonesia",
+  "title": "Simbol Unicode",
+  "intro": "Tabel simbol Unicode yang paling sering dipakai, dibagi dalam 22 kategori. Setiap simbol dilengkapi nama resmi, titik kode, entitas HTML, penulisan CSS dan JavaScript, serta kode Alt Windows jika ada.",
+  "click": "Sel tabel di GitHub tidak bisa disalin dengan sekali klik. Untuk menyalin simbol dengan klik, pakai {site}. Daftar ini dibuat untuk situs tersebut.",
+  "columns": [
+    "Kategori",
+    "Simbol",
+    "Contoh",
+    "Salin dengan klik"
+  ],
+  "open": "Buka",
+  "names": "Nama di tabel adalah nama resmi Unicode dalam bahasa Inggris.",
+  "data": "Berkas data",
+  "files": [
+    "satu objek per simbol",
+    "baris yang sama untuk lembar kerja",
+    "daftar sumber yang disusun manual"
+  ],
+  "codes": "Cara memakai kodenya",
+  "html": "HTML: tempel entitasnya, misalnya {html}.",
+  "css": "CSS: {css}. Tambahkan spasi setelah kode jika diikuti huruf atau angka.",
+  "js": "JavaScript: {js}.",
+  "windows": "Windows: nyalakan Num Lock, tahan Alt, lalu ketik angkanya di papan angka. Kode yang diawali 0 memakai Windows-1252, yang lain memakai code page 437, yaitu sistem berbahasa Inggris (AS).",
+  "mac": "Mac: tekan Control + Command + Spasi lalu cari berdasarkan nama.",
+  "license": "Lisensi",
+  "categories": {
+    "arrows": "Simbol panah",
+    "stars": "Simbol bintang",
+    "hearts": "Simbol hati",
+    "check-marks": "Simbol ceklis",
+    "math": "Simbol matematika",
+    "numbers": "Simbol angka",
+    "bullets": "Titik tengah",
+    "music": "Simbol musik",
+    "currency": "Simbol mata uang",
+    "brackets": "Simbol kurung",
+    "greek": "Huruf Yunani",
+    "quotation-marks": "Tanda kutip",
+    "punctuation": "Tanda baca",
+    "triangles": "Simbol segitiga",
+    "squares": "Simbol persegi",
+    "circles": "Simbol bulat",
+    "lines": "Simbol garis",
+    "gender": "Simbol laki-laki dan perempuan",
+    "zodiac": "Lambang zodiak",
+    "flowers": "Simbol bunga",
+    "crosses": "Simbol salib",
+    "japanese-letters": "Huruf Jepang"
+  }
+}

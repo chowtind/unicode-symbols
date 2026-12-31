@@ -1,0 +1,51 @@
+{
+  "language": "Deutsch",
+  "title": "Unicode-Zeichen",
+  "intro": "Tabellen der meistgenutzten Unicode-Symbole in 22 Kategorien. Zu jedem Zeichen stehen der offizielle Name, der Codepunkt, die HTML-Entität, die Schreibweise in CSS und JavaScript und, falls vorhanden, der Alt-Code für Windows.",
+  "click": "Auf GitHub lassen sich Tabellenzellen nicht per Klick kopieren. Zum Kopieren per Klick gibt es {site}. Für diese Seite wurde die Liste erstellt.",
+  "columns": [
+    "Kategorie",
+    "Zeichen",
+    "Beispiele",
+    "Per Klick kopieren"
+  ],
+  "open": "Öffnen",
+  "names": "Die Namen in den Tabellen sind die offiziellen englischen Unicode-Namen.",
+  "data": "Dateien",
+  "files": [
+    "ein Objekt pro Zeichen",
+    "dieselben Zeilen für Tabellenprogramme",
+    "die von Hand sortierte Ausgangsliste"
+  ],
+  "codes": "Die Codes verwenden",
+  "html": "HTML: die Entität einfügen, zum Beispiel {html}.",
+  "css": "CSS: {css}. Folgt ein Buchstabe oder eine Ziffer, gehört ein Leerzeichen hinter den Code.",
+  "js": "JavaScript: {js}.",
+  "windows": "Windows: Num-Taste einschalten, Alt gedrückt halten und die Zahl auf dem Ziffernblock eingeben. Codes mit führender 0 nutzen Windows-1252, die anderen Codepage 437, also ein System in Englisch (USA).",
+  "mac": "Mac: Control + Command + Leertaste drücken und nach dem Namen suchen.",
+  "license": "Lizenz",
+  "categories": {
+    "arrows": "Pfeil-Symbole",
+    "stars": "Stern-Symbole",
+    "hearts": "Herz-Symbole",
+    "check-marks": "Haken- und Häkchen-Symbole",
+    "math": "Mathematische Zeichen",
+    "numbers": "Eingekreiste Zahlen und Zahlen-Symbole",
+    "bullets": "Aufzählungszeichen",
+    "music": "Musiknoten und Musik-Symbole",
+    "currency": "Währungssymbole",
+    "brackets": "Klammern",
+    "greek": "Griechische Buchstaben",
+    "quotation-marks": "Anführungszeichen",
+    "punctuation": "Satzzeichen",
+    "triangles": "Dreieck-Symbole",
+    "squares": "Quadrat-Symbole",
+    "circles": "Kreis-Symbole",
+    "lines": "Striche und Linien",
+    "gender": "Weiblich- und Männlich-Zeichen",
+    "zodiac": "Sternzeichen-Symbole",
+    "flowers": "Blumen-Symbole",
+    "crosses": "Kreuz-Symbole",
+    "japanese-letters": "Japanische Zeichen"
+  }
+}

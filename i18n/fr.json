@@ -1,0 +1,51 @@
+{
+  "language": "Français",
+  "title": "Symboles Unicode",
+  "intro": "Des tableaux des symboles Unicode les plus utilisés, classés en 22 catégories. Chaque symbole est donné avec son nom officiel, son point de code, son entité HTML, ses notations CSS et JavaScript et, s’il existe, son code Alt Windows.",
+  "click": "GitHub ne permet pas de copier une cellule en un clic. Pour copier les symboles en un clic, utilisez {site}, le site pour lequel cette liste a été faite.",
+  "columns": [
+    "Catégorie",
+    "Symboles",
+    "Exemples",
+    "Copier en un clic"
+  ],
+  "open": "Ouvrir",
+  "names": "Les noms des tableaux sont les noms officiels Unicode, en anglais.",
+  "data": "Fichiers de données",
+  "files": [
+    "un objet par symbole",
+    "les mêmes lignes pour un tableur",
+    "la liste d’origine, classée à la main"
+  ],
+  "codes": "Utiliser les codes",
+  "html": "HTML : collez l’entité, par exemple {html}.",
+  "css": "CSS : {css}. Ajoutez une espace après le code s’il est suivi d’une lettre ou d’un chiffre.",
+  "js": "JavaScript : {js}.",
+  "windows": "Windows : avec Verr Num activé, maintenez Alt et tapez le nombre sur le pavé numérique. Les codes qui commencent par 0 utilisent Windows-1252, les autres la page de code 437, celle d’un système en anglais (États-Unis).",
+  "mac": "Mac : appuyez sur Contrôle + Commande + Espace et cherchez par nom.",
+  "license": "Licence",
+  "categories": {
+    "arrows": "Symboles flèche",
+    "stars": "Symboles et emojis étoile",
+    "hearts": "Emojis et symboles cœur",
+    "check-marks": "Cases cochées et coches",
+    "math": "Symboles mathématiques",
+    "numbers": "Chiffres entourés et chiffres romains",
+    "bullets": "Symboles point et puce",
+    "music": "Symboles musique",
+    "currency": "Symboles monétaires",
+    "brackets": "Crochets et parenthèses",
+    "greek": "Lettres grecques",
+    "quotation-marks": "Guillemets",
+    "punctuation": "Signes de ponctuation",
+    "triangles": "Symboles triangle",
+    "squares": "Symboles carré",
+    "circles": "Symboles rond et cercle",
+    "lines": "Lignes et barres",
+    "gender": "Symboles femme et homme",
+    "zodiac": "Symboles du zodiaque",
+    "flowers": "Symboles fleur",
+    "crosses": "Symboles croix",
+    "japanese-letters": "Caractères japonais"
+  }
+}

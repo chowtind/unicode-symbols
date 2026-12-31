@@ -1,0 +1,51 @@
+{
+  "language": "繁體中文",
+  "title": "Unicode 符號表",
+  "intro": "常用的 Unicode 符號，分成 22 類。每個符號都附上官方名稱、碼位、HTML 實體、CSS 與 JavaScript 寫法，有 Windows Alt 碼的也一併列出。",
+  "click": "GitHub 的表格不能點一下就複製。想直接點選複製，請用 {site}，這份清單就是為它整理的。",
+  "columns": [
+    "分類",
+    "數量",
+    "範例",
+    "點選複製"
+  ],
+  "open": "開啟",
+  "names": "表格裡的符號名稱是 Unicode 的英文官方名稱。",
+  "data": "資料檔案",
+  "files": [
+    "每個符號一筆資料",
+    "同樣的內容，適合試算表",
+    "人工分類的原始清單"
+  ],
+  "codes": "怎麼使用這些代碼",
+  "html": "HTML：直接貼上實體，例如 {html}。",
+  "css": "CSS：{css}。後面接字母或數字時，代碼後要加一個空格。",
+  "js": "JavaScript：{js}。",
+  "windows": "Windows：開啟 Num Lock，按住 Alt，用數字鍵盤輸入數字。以 0 開頭的是 Windows-1252 編碼，其他是 437 字碼頁，以英文（美國）系統為準。",
+  "mac": "Mac：按 Control + Command + 空白鍵，用名稱搜尋。",
+  "license": "授權",
+  "categories": {
+    "arrows": "箭頭符號",
+    "stars": "星星符號",
+    "hearts": "愛心符號",
+    "check-marks": "打勾符號",
+    "math": "數學符號",
+    "numbers": "數字符號",
+    "bullets": "點點符號",
+    "music": "音符符號",
+    "currency": "貨幣符號",
+    "brackets": "括號符號",
+    "greek": "希臘字母",
+    "quotation-marks": "引號",
+    "punctuation": "標點符號",
+    "triangles": "三角形符號",
+    "squares": "方形符號",
+    "circles": "圓形符號",
+    "lines": "直線符號",
+    "gender": "男女符號",
+    "zodiac": "星座符號",
+    "flowers": "花符號",
+    "crosses": "十字架符號",
+    "japanese-letters": "日文字母"
+  }
+}

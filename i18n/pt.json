@@ -1,0 +1,51 @@
+{
+  "language": "Português",
+  "title": "Símbolos Unicode",
+  "intro": "Tabelas com os símbolos Unicode mais usados, organizados em 22 categorias. Cada símbolo traz o nome oficial, o ponto de código, a entidade HTML, o escape de CSS e de JavaScript e, quando existe, o código Alt do Windows.",
+  "click": "O GitHub não permite copiar uma célula com um clique. Para copiar os símbolos com um clique, use {site}, o site para o qual esta lista foi feita.",
+  "columns": [
+    "Categoria",
+    "Símbolos",
+    "Exemplos",
+    "Copiar com um clique"
+  ],
+  "open": "Abrir",
+  "names": "Os nomes nas tabelas são os nomes oficiais do Unicode, em inglês.",
+  "data": "Arquivos de dados",
+  "files": [
+    "um objeto por símbolo",
+    "as mesmas linhas para planilhas",
+    "a lista original, organizada à mão"
+  ],
+  "codes": "Como usar os códigos",
+  "html": "HTML: cole a entidade, por exemplo {html}.",
+  "css": "CSS: {css}. Coloque um espaço depois do código se vier uma letra ou um número em seguida.",
+  "js": "JavaScript: {js}.",
+  "windows": "Windows: com o Num Lock ligado, segure Alt e digite o número no teclado numérico. Os códigos que começam com 0 usam Windows-1252 e os outros a página de código 437, a de um sistema em inglês (EUA).",
+  "mac": "Mac: pressione Control + Command + Espaço e procure pelo nome.",
+  "license": "Licença",
+  "categories": {
+    "arrows": "Símbolos de setas",
+    "stars": "Símbolos de estrelas",
+    "hearts": "Símbolos de coração",
+    "check-marks": "Símbolos de check",
+    "math": "Símbolos matemáticos",
+    "numbers": "Símbolos de números",
+    "bullets": "Símbolos de marcadores",
+    "music": "Símbolos musicais",
+    "currency": "Símbolos de moedas",
+    "brackets": "Colchetes e aspas",
+    "greek": "Letras gregas",
+    "quotation-marks": "Aspas",
+    "punctuation": "Sinais de pontuação",
+    "triangles": "Símbolos de triângulo",
+    "squares": "Símbolos quadrados",
+    "circles": "Símbolos de bola e círculo",
+    "lines": "Linhas, traços e barras",
+    "gender": "Símbolos de gênero",
+    "zodiac": "Símbolos dos signos",
+    "flowers": "Símbolos de flor",
+    "crosses": "Símbolos de cruz",
+    "japanese-letters": "Letras japonesas"
+  }
+}

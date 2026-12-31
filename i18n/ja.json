@@ -1,0 +1,51 @@
+{
+  "language": "日本語",
+  "title": "Unicode 記号一覧",
+  "intro": "よく使われる Unicode 記号を 22 種類に分けた一覧です。正式名称、コードポイント、HTML 実体参照、CSS と JavaScript での書き方を載せ、Windows の Alt コードがあるものはそれも載せています。",
+  "click": "GitHub の表はクリックでコピーできません。クリックでコピーしたいときは {site} を使ってください。この一覧はそのサイトのために作りました。",
+  "columns": [
+    "分類",
+    "数",
+    "例",
+    "クリックでコピー"
+  ],
+  "open": "開く",
+  "names": "表の記号名は Unicode の英語の正式名称です。",
+  "data": "データファイル",
+  "files": [
+    "記号ごとに 1 件のデータ",
+    "同じ内容を表計算ソフト向けにしたもの",
+    "手作業で分類した元のリスト"
+  ],
+  "codes": "コードの使い方",
+  "html": "HTML：{html} のように実体参照をそのまま貼り付けます。",
+  "css": "CSS：{css}。直後に英数字が続くときは、コードのあとに半角スペースを入れます。",
+  "js": "JavaScript：{js}。",
+  "windows": "Windows：Num Lock をオンにし、Alt を押しながらテンキーで数字を入力します。0 で始まるものは Windows-1252、それ以外はコードページ 437 で、英語（米国）の環境を前提にしています。",
+  "mac": "Mac：Control + Command + スペースを押し、名前で検索します。",
+  "license": "ライセンス",
+  "categories": {
+    "arrows": "矢印記号",
+    "stars": "星マーク・星絵文字",
+    "hearts": "ハート記号",
+    "check-marks": "チェックマーク",
+    "math": "数学記号",
+    "numbers": "数字記号",
+    "bullets": "箇条書き記号",
+    "music": "音符記号",
+    "currency": "通貨記号",
+    "brackets": "かっこ記号",
+    "greek": "ギリシャ文字",
+    "quotation-marks": "引用符",
+    "punctuation": "句読点・約物",
+    "triangles": "三角記号",
+    "squares": "四角記号",
+    "circles": "丸記号",
+    "lines": "線記号・罫線",
+    "gender": "性別記号",
+    "zodiac": "星座記号",
+    "flowers": "花記号",
+    "crosses": "十字架の記号",
+    "japanese-letters": "ひらがな・カタカナ"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "language": "Türkçe",
+  "title": "Unicode sembolleri",
+  "intro": "En çok kullanılan Unicode sembolleri, 22 kategoride tablolar hâlinde. Her sembolün resmî adı, kod noktası, HTML varlığı, CSS ve JavaScript yazımı ve varsa Windows Alt kodu yer alır.",
+  "click": "GitHub’da tablo hücreleri tek tıkla kopyalanamaz. Tıklayarak kopyalamak için {site} adresini kullanın. Bu liste o site için hazırlandı.",
+  "columns": [
+    "Kategori",
+    "Sembol",
+    "Örnekler",
+    "Tıklayarak kopyala"
+  ],
+  "open": "Aç",
+  "names": "Tablolardaki adlar Unicode’un resmî İngilizce adlarıdır.",
+  "data": "Veri dosyaları",
+  "files": [
+    "her sembol için bir nesne",
+    "aynı satırlar, hesap tablosu için",
+    "elle sınıflandırılmış kaynak liste"
+  ],
+  "codes": "Kodların kullanımı",
+  "html": "HTML: varlığı yapıştırın, örneğin {html}.",
+  "css": "CSS: {css}. Ardından harf veya rakam geliyorsa koddan sonra bir boşluk bırakın.",
+  "js": "JavaScript: {js}.",
+  "windows": "Windows: Num Lock açıkken Alt tuşunu basılı tutun ve sayıyı sayısal tuş takımından yazın. 0 ile başlayan kodlar Windows-1252, diğerleri 437 kod sayfasını kullanır ve İngilizce (ABD) sistemi esas alır.",
+  "mac": "Mac: Control + Command + Boşluk tuşlarına basın ve ada göre arayın.",
+  "license": "Lisans",
+  "categories": {
+    "arrows": "Ok işareti sembolleri",
+    "stars": "Yıldız sembolleri",
+    "hearts": "İçi boş kalp ve kalp sembolleri",
+    "check-marks": "Tik işareti sembolleri",
+    "math": "Matematik sembolleri",
+    "numbers": "Sayı sembolleri",
+    "bullets": "Madde işareti sembolleri",
+    "music": "Müzik işaretleri",
+    "currency": "Para birimi sembolleri",
+    "brackets": "Köşeli parantez sembolleri",
+    "greek": "Yunan harfleri",
+    "quotation-marks": "Tırnak işareti",
+    "punctuation": "Noktalama işaretleri",
+    "triangles": "Üçgen sembolleri",
+    "squares": "Kare sembolleri",
+    "circles": "Daire sembolleri",
+    "lines": "Çizgi sembolleri",
+    "gender": "Cinsiyet sembolleri",
+    "zodiac": "Zodyak sembolleri",
+    "flowers": "Çiçek sembolleri",
+    "crosses": "Haç sembolleri",
+    "japanese-letters": "Japonca harfler"
+  }
+}

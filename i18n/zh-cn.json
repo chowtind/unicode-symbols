@@ -1,0 +1,51 @@
+{
+  "language": "简体中文",
+  "title": "Unicode 符号表",
+  "intro": "常用的 Unicode 符号，分成 22 类。每个符号都附上官方名称、码位、HTML 实体、CSS 和 JavaScript 写法，有 Windows Alt 码的也一并列出。",
+  "click": "GitHub 的表格不能点一下就复制。想直接点击复制，请用 {site}，这份清单就是为它整理的。",
+  "columns": [
+    "分类",
+    "数量",
+    "示例",
+    "点击复制"
+  ],
+  "open": "打开",
+  "names": "表格里的符号名称是 Unicode 的英文官方名称。",
+  "data": "数据文件",
+  "files": [
+    "每个符号一条数据",
+    "同样的内容，适合电子表格",
+    "人工分类的原始清单"
+  ],
+  "codes": "怎么使用这些代码",
+  "html": "HTML：直接粘贴实体，例如 {html}。",
+  "css": "CSS：{css}。后面接字母或数字时，代码后要加一个空格。",
+  "js": "JavaScript：{js}。",
+  "windows": "Windows：打开 Num Lock，按住 Alt，用数字小键盘输入数字。以 0 开头的是 Windows-1252 编码，其他是 437 代码页，以英文（美国）系统为准。",
+  "mac": "Mac：按 Control + Command + 空格，用名称搜索。",
+  "license": "许可",
+  "categories": {
+    "arrows": "箭头符号",
+    "stars": "星星符号",
+    "hearts": "爱心符号",
+    "check-marks": "打勾符号",
+    "math": "数学符号",
+    "numbers": "数字符号",
+    "bullets": "点点符号",
+    "music": "音符符号",
+    "currency": "货币符号",
+    "brackets": "括号符号",
+    "greek": "希腊字母",
+    "quotation-marks": "引号",
+    "punctuation": "标点符号",
+    "triangles": "三角形符号",
+    "squares": "方形符号",
+    "circles": "圆形符号",
+    "lines": "直线符号",
+    "gender": "男女符号",
+    "zodiac": "星座符号",
+    "flowers": "花符号",
+    "crosses": "十字架符号",
+    "japanese-letters": "日文字母"
+  }
+}

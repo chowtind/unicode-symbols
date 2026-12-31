@@ -1,0 +1,51 @@
+{
+  "language": "Polski",
+  "title": "Symbole Unicode",
+  "intro": "Tabele najczęściej używanych symboli Unicode w 22 kategoriach. Przy każdym symbolu podano oficjalną nazwę, punkt kodowy, encję HTML, zapis w CSS i JavaScript oraz kod Alt dla Windows, jeśli istnieje.",
+  "click": "Na GitHubie nie da się skopiować komórki tabeli jednym kliknięciem. Do kopiowania kliknięciem służy {site}. Ta lista powstała dla tej strony.",
+  "columns": [
+    "Kategoria",
+    "Symbole",
+    "Przykłady",
+    "Kopiowanie kliknięciem"
+  ],
+  "open": "Otwórz",
+  "names": "Nazwy w tabelach to oficjalne angielskie nazwy Unicode.",
+  "data": "Pliki z danymi",
+  "files": [
+    "jeden obiekt na symbol",
+    "te same wiersze do arkusza kalkulacyjnego",
+    "ręcznie uporządkowana lista źródłowa"
+  ],
+  "codes": "Jak używać kodów",
+  "html": "HTML: wklej encję, na przykład {html}.",
+  "css": "CSS: {css}. Jeśli dalej jest litera lub cyfra, dodaj spację po kodzie.",
+  "js": "JavaScript: {js}.",
+  "windows": "Windows: włącz Num Lock, przytrzymaj Alt i wpisz liczbę na klawiaturze numerycznej. Kody zaczynające się od 0 korzystają z Windows-1252, pozostałe ze strony kodowej 437, czyli systemu w języku angielskim (USA).",
+  "mac": "Mac: naciśnij Control + Command + spację i wyszukaj po nazwie.",
+  "license": "Licencja",
+  "categories": {
+    "arrows": "Strzałki",
+    "stars": "Gwiazdki",
+    "hearts": "Serduszka",
+    "check-marks": "Ptaszki i krzyżyki",
+    "math": "Znaki matematyczne",
+    "numbers": "Cyfry i liczby",
+    "bullets": "Punktory",
+    "music": "Nutki i symbole muzyczne",
+    "currency": "Symbole walut",
+    "brackets": "Nawiasy i cudzysłowy",
+    "greek": "Alfabet grecki",
+    "quotation-marks": "Cudzysłowy",
+    "punctuation": "Znaki interpunkcyjne",
+    "triangles": "Trójkąty",
+    "squares": "Kwadraty",
+    "circles": "Kółka",
+    "lines": "Kreski i linie",
+    "gender": "Znaki płci",
+    "zodiac": "Znaki zodiaku",
+    "flowers": "Kwiatki",
+    "crosses": "Krzyże",
+    "japanese-letters": "Japońskie znaki"
+  }
+}

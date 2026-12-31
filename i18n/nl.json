@@ -1,0 +1,51 @@
+{
+  "language": "Nederlands",
+  "title": "Unicode-symbolen",
+  "intro": "Tabellen met de meest gebruikte Unicode-symbolen in 22 categorieën. Bij elk symbool staan de officiële naam, het codepunt, de HTML-entiteit, de notatie voor CSS en JavaScript en, als die bestaat, de Alt-code voor Windows.",
+  "click": "Op GitHub kun je een tabelcel niet met één klik kopiëren. Gebruik daarvoor {site}, de site waarvoor deze lijst is gemaakt.",
+  "columns": [
+    "Categorie",
+    "Symbolen",
+    "Voorbeelden",
+    "Kopiëren met één klik"
+  ],
+  "open": "Openen",
+  "names": "De namen in de tabellen zijn de officiële Engelse Unicode-namen.",
+  "data": "Gegevensbestanden",
+  "files": [
+    "één object per symbool",
+    "dezelfde rijen voor een spreadsheet",
+    "de met de hand gesorteerde bronlijst"
+  ],
+  "codes": "De codes gebruiken",
+  "html": "HTML: plak de entiteit, bijvoorbeeld {html}.",
+  "css": "CSS: {css}. Zet een spatie achter de code als er een letter of cijfer volgt.",
+  "js": "JavaScript: {js}.",
+  "windows": "Windows: zet Num Lock aan, houd Alt ingedrukt en typ het getal op het numerieke toetsenblok. Codes die met 0 beginnen gebruiken Windows-1252, de andere codetabel 437, dus een systeem in het Engels (VS).",
+  "mac": "Mac: druk op Control + Command + spatie en zoek op naam.",
+  "license": "Licentie",
+  "categories": {
+    "arrows": "Pijl symbolen",
+    "stars": "Ster symbolen",
+    "hearts": "Hartje symbolen",
+    "check-marks": "Vinkje symbolen",
+    "math": "Wiskundige symbolen",
+    "numbers": "Cijfer symbolen",
+    "bullets": "Opsommingstekens",
+    "music": "Muzieknoten",
+    "currency": "Valutasymbolen",
+    "brackets": "Haakjes",
+    "greek": "Griekse letters",
+    "quotation-marks": "Aanhalingstekens",
+    "punctuation": "Leestekens",
+    "triangles": "Driehoek symbolen",
+    "squares": "Vierkant symbolen",
+    "circles": "Cirkel symbolen",
+    "lines": "Lijn symbolen",
+    "gender": "Man en vrouw tekens",
+    "zodiac": "Sterrenbeeld symbolen",
+    "flowers": "Bloem symbolen",
+    "crosses": "Kruis symbolen",
+    "japanese-letters": "Japanse letters"
+  }
+}

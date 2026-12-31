@@ -1,0 +1,51 @@
+{
+  "language": "Español",
+  "title": "Símbolos Unicode",
+  "intro": "Tablas con los símbolos Unicode más usados, ordenados en 22 categorías. Cada símbolo incluye su nombre oficial, punto de código, entidad HTML, escape de CSS y de JavaScript y, si existe, el código Alt de Windows.",
+  "click": "GitHub no permite copiar una celda con un clic. Para copiar los símbolos con un clic, usa {site}, el sitio para el que se hizo esta lista.",
+  "columns": [
+    "Categoría",
+    "Símbolos",
+    "Ejemplos",
+    "Copiar con un clic"
+  ],
+  "open": "Abrir",
+  "names": "Los nombres de las tablas son los nombres oficiales de Unicode, en inglés.",
+  "data": "Archivos de datos",
+  "files": [
+    "un objeto por símbolo",
+    "las mismas filas para hojas de cálculo",
+    "la lista original, clasificada a mano"
+  ],
+  "codes": "Cómo usar los códigos",
+  "html": "HTML: pega la entidad, por ejemplo {html}.",
+  "css": "CSS: {css}. Añade un espacio después del código si sigue una letra o un número.",
+  "js": "JavaScript: {js}.",
+  "windows": "Windows: con Bloq Num activado, mantén pulsada la tecla Alt y escribe el número en el teclado numérico. Los códigos que empiezan por 0 usan Windows-1252 y los demás la página de códigos 437, la de un sistema en inglés (EE. UU.).",
+  "mac": "Mac: pulsa Control + Comando + Espacio y busca por nombre.",
+  "license": "Licencia",
+  "categories": {
+    "arrows": "Símbolos de flechas",
+    "stars": "Símbolos de estrellas",
+    "hearts": "Símbolos de corazones",
+    "check-marks": "Símbolos de tick y check",
+    "math": "Símbolos matemáticos",
+    "numbers": "Símbolos de números",
+    "bullets": "Símbolos de viñetas",
+    "music": "Símbolos musicales",
+    "currency": "Símbolos de monedas",
+    "brackets": "Corchetes y comillas",
+    "greek": "Letras griegas",
+    "quotation-marks": "Comillas",
+    "punctuation": "Signos de puntuación",
+    "triangles": "Símbolos de triángulos",
+    "squares": "Símbolos de cuadrados",
+    "circles": "Símbolos de círculos",
+    "lines": "Símbolos de líneas",
+    "gender": "Símbolos de género",
+    "zodiac": "Símbolos del zodiaco",
+    "flowers": "Símbolos de flores",
+    "crosses": "Símbolos de cruces",
+    "japanese-letters": "Letras japonesas"
+  }
+}

@@ -1,3 +1,7 @@
+<!-- languages -->
+**English** | [العربية](README.ar.md) | [Deutsch](README.de.md) | [Español](README.es.md) | [Français](README.fr.md) | [हिन्दी](README.hi.md) | [Bahasa Indonesia](README.id.md) | [Italiano](README.it.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [Nederlands](README.nl.md) | [Polski](README.pl.md) | [Português](README.pt.md) | [Русский](README.ru.md) | [ไทย](README.th.md) | [Türkçe](README.tr.md) | [Українська](README.uk.md) | [Tiếng Việt](README.vi.md) | [简体中文](README.zh-cn.md) | [繁體中文](README.zh-tw.md)
+<!-- /languages -->
+
 # Unicode symbols
 
 Tables of the Unicode symbols people copy most often, sorted into 22 categories. Every symbol comes with its official name, code point, HTML entity, CSS escape, JavaScript escape and, where one exists, the Windows Alt code.
@@ -57,7 +61,7 @@ Some symbols, such as ❤ and ✔, have a text form and an emoji form. Append U+
 
 ## Changing the list
 
-Edit `data/groups.json`, then run `python3 build.py`. It needs Python 3.9 or later and no packages. Pull requests with missing symbols are welcome.
+Edit `data/groups.json`, then run `python3 build.py`. It needs Python 3.9 or later and no packages. The translated READMEs come from `i18n/`, one file per language. Pull requests with missing symbols, new languages or better translations are welcome.
 
 ## License
 
