@@ -7,6 +7,8 @@ import unicodedata
 from html.entities import codepoint2name
 from pathlib import Path
 
+import pages
+
 ROOT = Path(__file__).parent
 HOME = "https://yestoolbox.com/"
 SITE = HOME + "symbols/"
@@ -61,7 +63,7 @@ def switcher(translations, current):
 def localized(lang, t, stats, translations):
     site = f"{HOME}{lang}/symbols/"
     code = {"html": "`&rarr;`", "css": '`content: "\\2192";`', "js": '`"\\u2192"`'}
-    out = [switcher(translations, lang), "", f"# {t['title']}", "", t["intro"], "", t["click"].replace("{site}", f"[yestoolbox.com]({site})"), ""]
+    out = [switcher(translations, lang), "", f"# {t['title']}", "", t["intro"], "", t["click"].replace("{site}", f"[yestoolbox.com]({site})"), "", f"[{t['page']['heading']}]({pages.PAGES}{lang}/)", ""]
     out += ["| " + " | ".join(t["columns"]) + " |", "|---|---|---|---|"]
     for cid, count, examples in stats:
         out.append(f"| [{t['categories'][cid]}](tables/{cid}.md) | {count} | {examples} | [{t['open']}]({site}{cid}/) |")
@@ -107,6 +109,8 @@ def main():
     for lang, t in translations.items():
         localized(lang, t, stats, translations)
     print(len(categories), "categories,", len(rows), "rows,", len({r["symbol"] for r in rows}), "different symbols,", len(translations) + 1, "languages")
+
+    pages.main()
 
 
 if __name__ == "__main__":

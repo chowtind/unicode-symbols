@@ -6,6 +6,8 @@ Tabellen der meistgenutzten Unicode-Symbole in 22 Kategorien. Zu jedem Zeichen s
 
 Auf GitHub lassen sich Tabellenzellen nicht per Klick kopieren. Zum Kopieren per Klick gibt es [yestoolbox.com](https://yestoolbox.com/de/symbols/). Für diese Seite wurde die Liste erstellt.
 
+[Codes für Unicode-Zeichen](https://chowtind.github.io/unicode-symbols/de/)
+
 | Kategorie | Zeichen | Beispiele | Per Klick kopieren |
 |---|---|---|---|
 | [Pfeil-Symbole](tables/arrows.md) | 97 | ← ↑ → ↓ ↔ ↕ ↖ ↗ ↘ ↙ | [Öffnen](https://yestoolbox.com/de/symbols/arrows/) |

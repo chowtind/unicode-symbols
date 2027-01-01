@@ -24,6 +24,19 @@
   "windows": "Windows : avec Verr Num activé, maintenez Alt et tapez le nombre sur le pavé numérique. Les codes qui commencent par 0 utilisent Windows-1252, les autres la page de code 437, celle d’un système en anglais (États-Unis).",
   "mac": "Mac : appuyez sur Contrôle + Commande + Espace et cherchez par nom.",
   "license": "Licence",
+  "page": {
+    "heading": "Codes des symboles Unicode",
+    "search": "Chercher un symbole, un nom anglais ou un code",
+    "copied": "Copié",
+    "none": "Aucun symbole trouvé",
+    "symbol": "Symbole",
+    "name": "Nom",
+    "codepoint": "Point de code",
+    "download": "Télécharger le JSON et le CSV sur GitHub",
+    "all": "Tous",
+    "intro": "Collez un symbole pour savoir ce que c’est, ou tapez un nom pour trouver son code. Chaque ligne donne le nom officiel, le point de code, l’entité HTML, les notations CSS et JavaScript et, s’il existe, le code Alt Windows.",
+    "note": "Cette liste vient de {site}, où l’on peut aussi copier des émojis et des kaomojis."
+  },
   "categories": {
     "arrows": "Symboles flèche",
     "stars": "Symboles et emojis étoile",

@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Unicode 記号のコード検索: HTML, CSS, JavaScript, Alt</title>
+<meta name="description" content="記号を入力すると正体が分かり、名前を入力するとコードが見つかります。正式名称、コードポイント、HTML 実体参照、CSS と JavaScript の書き方を載せ、Windows の Alt コードがあるものはそれも載せています。">
+<link rel="canonical" href="https://chowtind.github.io/unicode-symbols/ja/">
+<link rel="alternate" hreflang="en" href="https://chowtind.github.io/unicode-symbols/">
+<link rel="alternate" hreflang="ar" href="https://chowtind.github.io/unicode-symbols/ar/">
+<link rel="alternate" hreflang="de" href="https://chowtind.github.io/unicode-symbols/de/">
+<link rel="alternate" hreflang="es" href="https://chowtind.github.io/unicode-symbols/es/">
+<link rel="alternate" hreflang="fr" href="https://chowtind.github.io/unicode-symbols/fr/">
+<link rel="alternate" hreflang="hi" href="https://chowtind.github.io/unicode-symbols/hi/">
+<link rel="alternate" hreflang="id" href="https://chowtind.github.io/unicode-symbols/id/">
+<link rel="alternate" hreflang="it" href="https://chowtind.github.io/unicode-symbols/it/">
+<link rel="alternate" hreflang="ja" href="https://chowtind.github.io/unicode-symbols/ja/">
+<link rel="alternate" hreflang="ko" href="https://chowtind.github.io/unicode-symbols/ko/">
+<link rel="alternate" hreflang="nl" href="https://chowtind.github.io/unicode-symbols/nl/">
+<link rel="alternate" hreflang="pl" href="https://chowtind.github.io/unicode-symbols/pl/">
+<link rel="alternate" hreflang="pt" href="https://chowtind.github.io/unicode-symbols/pt/">
+<link rel="alternate" hreflang="ru" href="https://chowtind.github.io/unicode-symbols/ru/">
+<link rel="alternate" hreflang="th" href="https://chowtind.github.io/unicode-symbols/th/">
+<link rel="alternate" hreflang="tr" href="https://chowtind.github.io/unicode-symbols/tr/">
+<link rel="alternate" hreflang="uk" href="https://chowtind.github.io/unicode-symbols/uk/">
+<link rel="alternate" hreflang="vi" href="https://chowtind.github.io/unicode-symbols/vi/">
+<link rel="alternate" hreflang="zh-Hans" href="https://chowtind.github.io/unicode-symbols/zh-cn/">
+<link rel="alternate" hreflang="zh-Hant" href="https://chowtind.github.io/unicode-symbols/zh-tw/">
+<link rel="alternate" hreflang="x-default" href="https://chowtind.github.io/unicode-symbols/">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<main>
+<h1>Unicode 記号のコード検索</h1>
+<p>記号を入力すると正体が分かり、名前を入力するとコードが見つかります。正式名称、コードポイント、HTML 実体参照、CSS と JavaScript の書き方を載せ、Windows の Alt コードがあるものはそれも載せています。</p>
+<p>この一覧は <a href="https://yestoolbox.com/ja/symbols/">yestoolbox.com</a> のデータをもとにしています。絵文字や顔文字のコピーもそちらでできます。</p>
+<form id="filter" role="search">
+<input type="search" id="q" placeholder="記号、英語名、コードで検索" aria-label="記号、英語名、コードで検索" autocomplete="off">
+<select id="c" aria-label="すべて"><option value="">すべて</option><option value="arrows">矢印記号</option><option value="stars">星マーク・星絵文字</option><option value="hearts">ハート記号</option><option value="check-marks">チェックマーク</option><option value="math">数学記号</option><option value="numbers">数字記号</option><option value="bullets">箇条書き記号</option><option value="music">音符記号</option><option value="currency">通貨記号</option><option value="brackets">かっこ記号</option><option value="greek">ギリシャ文字</option><option value="quotation-marks">引用符</option><option value="punctuation">句読点・約物</option><option value="triangles">三角記号</option><option value="squares">四角記号</option><option value="circles">丸記号</option><option value="lines">線記号・罫線</option><option value="gender">性別記号</option><option value="zodiac">星座記号</option><option value="flowers">花記号</option><option value="crosses">十字架の記号</option><option value="japanese-letters">ひらがな・カタカナ</option></select>
+<output id="n"></output>
+</form>
+<div class="wrap"><table><thead><tr><th scope=col>記号</th><th scope=col>名前</th><th scope=col>コードポイント</th><th scope=col>HTML</th><th scope=col>CSS</th><th scope=col>JavaScript</th><th scope=col>Windows</th></tr></thead><tbody id="rows"></tbody></table></div>
+<p id="none" hidden>該当する記号はありません</p>
+<h2>コードの使い方</h2>
+<ul><li>HTML：<code>&amp;rarr;</code> のように実体参照をそのまま貼り付けます。</li><li>CSS：<code>content: "\2192";</code>。直後に英数字が続くときは、コードのあとに半角スペースを入れます。</li><li>JavaScript：<code>"\u2192"</code>。</li><li>Windows：Num Lock をオンにし、Alt を押しながらテンキーで数字を入力します。0 で始まるものは Windows-1252、それ以外はコードページ 437 で、英語（米国）の環境を前提にしています。</li><li>Mac：Control + Command + スペースを押し、名前で検索します。</li></ul>
+<p>表の記号名は Unicode の英語の正式名称です。 <a href="https://github.com/chowtind/unicode-symbols">JSON と CSV を GitHub でダウンロード</a></p>
+</main>
+<footer><ul><li><a href="../" lang="en">English</a></li><li><a href="../ar/" lang="ar">العربية</a></li><li><a href="../de/" lang="de">Deutsch</a></li><li><a href="../es/" lang="es">Español</a></li><li><a href="../fr/" lang="fr">Français</a></li><li><a href="../hi/" lang="hi">हिन्दी</a></li><li><a href="../id/" lang="id">Bahasa Indonesia</a></li><li><a href="../it/" lang="it">Italiano</a></li><li><a href="../ja/" lang="ja" aria-current=page>日本語</a></li><li><a href="../ko/" lang="ko">한국어</a></li><li><a href="../nl/" lang="nl">Nederlands</a></li><li><a href="../pl/" lang="pl">Polski</a></li><li><a href="../pt/" lang="pt">Português</a></li><li><a href="../ru/" lang="ru">Русский</a></li><li><a href="../th/" lang="th">ไทย</a></li><li><a href="../tr/" lang="tr">Türkçe</a></li><li><a href="../uk/" lang="uk">Українська</a></li><li><a href="../vi/" lang="vi">Tiếng Việt</a></li><li><a href="../zh-cn/" lang="zh-Hans">简体中文</a></li><li><a href="../zh-tw/" lang="zh-Hant">繁體中文</a></li></ul></footer>
+<div id="toast" role="status" data-text="コピーしました"></div>
+<script src="../app.js" data-json="../symbols.json"></script>
+</body>
+</html>

@@ -6,6 +6,8 @@
 
 ตารางบน GitHub คลิกเพื่อคัดลอกไม่ได้ ถ้าต้องการคลิกแล้วคัดลอก ใช้ [yestoolbox.com](https://yestoolbox.com/th/symbols/) ซึ่งเป็นเว็บที่รายการนี้ทำขึ้นมาเพื่อใช้งาน
 
+[รหัสสัญลักษณ์ Unicode](https://chowtind.github.io/unicode-symbols/th/)
+
 | หมวด | จำนวน | ตัวอย่าง | คลิกเพื่อคัดลอก |
 |---|---|---|---|
 | [ลูกศร](tables/arrows.md) | 97 | ← ↑ → ↓ ↔ ↕ ↖ ↗ ↘ ↙ | [เปิด](https://yestoolbox.com/th/symbols/arrows/) |

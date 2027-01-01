@@ -24,6 +24,19 @@
   "windows": "Windows：打开 Num Lock，按住 Alt，用数字小键盘输入数字。以 0 开头的是 Windows-1252 编码，其他是 437 代码页，以英文（美国）系统为准。",
   "mac": "Mac：按 Control + Command + 空格，用名称搜索。",
   "license": "许可",
+  "page": {
+    "heading": "Unicode 符号代码查询",
+    "search": "输入符号、英文名称或代码",
+    "copied": "已复制",
+    "none": "没有符合的符号",
+    "symbol": "符号",
+    "name": "名称",
+    "codepoint": "码位",
+    "download": "在 GitHub 下载 JSON 和 CSV",
+    "all": "全部",
+    "intro": "输入符号可以查出它是什么，输入名称可以找到代码。每个符号都列出官方名称、码位、HTML 实体、CSS 和 JavaScript 写法，有 Windows Alt 码的也一并列出。",
+    "note": "这份清单来自 {site}，那里还能复制 emoji 和颜文字。"
+  },
   "categories": {
     "arrows": "箭头符号",
     "stars": "星星符号",

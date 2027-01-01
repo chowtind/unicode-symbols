@@ -24,6 +24,19 @@
   "windows": "Windows: com o Num Lock ligado, segure Alt e digite o número no teclado numérico. Os códigos que começam com 0 usam Windows-1252 e os outros a página de código 437, a de um sistema em inglês (EUA).",
   "mac": "Mac: pressione Control + Command + Espaço e procure pelo nome.",
   "license": "Licença",
+  "page": {
+    "heading": "Códigos de símbolos Unicode",
+    "search": "Busque por símbolo, nome em inglês ou código",
+    "copied": "Copiado",
+    "none": "Nenhum símbolo encontrado",
+    "symbol": "Símbolo",
+    "name": "Nome",
+    "codepoint": "Ponto de código",
+    "download": "Baixar JSON e CSV no GitHub",
+    "all": "Todos",
+    "intro": "Cole um símbolo para saber qual é ou digite um nome para achar o código. Cada linha traz o nome oficial, o ponto de código, a entidade HTML, os escapes de CSS e JavaScript e, quando existe, o código Alt do Windows.",
+    "note": "Esta lista vem de {site}, onde também dá para copiar emojis e kaomojis."
+  },
   "categories": {
     "arrows": "Símbolos de setas",
     "stars": "Símbolos de estrelas",

@@ -6,6 +6,8 @@ En çok kullanılan Unicode sembolleri, 22 kategoride tablolar hâlinde. Her sem
 
 GitHub’da tablo hücreleri tek tıkla kopyalanamaz. Tıklayarak kopyalamak için [yestoolbox.com](https://yestoolbox.com/tr/symbols/) adresini kullanın. Bu liste o site için hazırlandı.
 
+[Unicode sembol kodları](https://chowtind.github.io/unicode-symbols/tr/)
+
 | Kategori | Sembol | Örnekler | Tıklayarak kopyala |
 |---|---|---|---|
 | [Ok işareti sembolleri](tables/arrows.md) | 97 | ← ↑ → ↓ ↔ ↕ ↖ ↗ ↘ ↙ | [Aç](https://yestoolbox.com/tr/symbols/arrows/) |

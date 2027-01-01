@@ -24,6 +24,19 @@
   "windows": "Windows: Num-Taste einschalten, Alt gedrückt halten und die Zahl auf dem Ziffernblock eingeben. Codes mit führender 0 nutzen Windows-1252, die anderen Codepage 437, also ein System in Englisch (USA).",
   "mac": "Mac: Control + Command + Leertaste drücken und nach dem Namen suchen.",
   "license": "Lizenz",
+  "page": {
+    "heading": "Codes für Unicode-Zeichen",
+    "search": "Nach Zeichen, englischem Namen oder Code suchen",
+    "copied": "Kopiert",
+    "none": "Kein passendes Zeichen",
+    "symbol": "Zeichen",
+    "name": "Name",
+    "codepoint": "Codepunkt",
+    "download": "JSON und CSV auf GitHub herunterladen",
+    "all": "Alle",
+    "intro": "Ein Zeichen einfügen, um zu sehen, was es ist, oder einen Namen eingeben, um den Code zu finden. Jede Zeile enthält den offiziellen Namen, den Codepunkt, die HTML-Entität, die Schreibweise in CSS und JavaScript und, falls vorhanden, den Alt-Code für Windows.",
+    "note": "Die Liste stammt von {site}. Dort lassen sich auch Emojis und Kaomojis kopieren."
+  },
   "categories": {
     "arrows": "Pfeil-Symbole",
     "stars": "Stern-Symbole",

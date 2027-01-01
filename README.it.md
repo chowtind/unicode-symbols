@@ -6,6 +6,8 @@ Tabelle dei simboli Unicode più usati, divisi in 22 categorie. Per ogni simbolo
 
 Su GitHub non si può copiare una cella con un clic. Per copiare i simboli con un clic usa [yestoolbox.com](https://yestoolbox.com/it/symbols/), il sito per cui è nato questo elenco.
 
+[Codici dei simboli Unicode](https://chowtind.github.io/unicode-symbols/it/)
+
 | Categoria | Simboli | Esempi | Copia con un clic |
 |---|---|---|---|
 | [Simboli frecce](tables/arrows.md) | 97 | ← ↑ → ↓ ↔ ↕ ↖ ↗ ↘ ↙ | [Apri](https://yestoolbox.com/it/symbols/arrows/) |

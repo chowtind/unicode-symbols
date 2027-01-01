@@ -6,6 +6,8 @@
 
 لا يمكن نسخ خلايا الجداول في GitHub بنقرة واحدة. لنسخ الرموز بالنقر استخدم [yestoolbox.com](https://yestoolbox.com/ar/symbols/)، وهو الموقع الذي أُعدّت له هذه القائمة.
 
+[أكواد رموز يونيكود](https://chowtind.github.io/unicode-symbols/ar/)
+
 | الفئة | العدد | أمثلة | النسخ بالنقر |
 |---|---|---|---|
 | [رموز سهم وأسهم](tables/arrows.md) | 97 | ← ↑ → ↓ ↔ ↕ ↖ ↗ ↘ ↙ | [فتح](https://yestoolbox.com/ar/symbols/arrows/) |

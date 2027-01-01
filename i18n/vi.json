@@ -24,6 +24,19 @@
   "windows": "Windows: bật Num Lock, giữ Alt rồi gõ số trên bàn phím số. Mã bắt đầu bằng 0 dùng Windows-1252, các mã khác dùng bảng mã 437, tức hệ thống tiếng Anh (Mỹ).",
   "mac": "Mac: nhấn Control + Command + Phím cách rồi tìm theo tên.",
   "license": "Giấy phép",
+  "page": {
+    "heading": "Mã ký hiệu Unicode",
+    "search": "Tìm theo ký hiệu, tên tiếng Anh hoặc mã",
+    "copied": "Đã sao chép",
+    "none": "Không có ký hiệu phù hợp",
+    "symbol": "Ký hiệu",
+    "name": "Tên",
+    "codepoint": "Điểm mã",
+    "download": "Tải JSON và CSV trên GitHub",
+    "all": "Tất cả",
+    "intro": "Dán một ký hiệu để biết đó là gì, hoặc gõ tên để tìm mã. Mỗi dòng có tên chính thức, điểm mã, thực thể HTML, cách viết trong CSS và JavaScript, cùng mã Alt trên Windows nếu có.",
+    "note": "Danh sách này lấy từ {site}, nơi bạn cũng có thể sao chép emoji và kaomoji."
+  },
   "categories": {
     "arrows": "Ký hiệu mũi tên",
     "stars": "Ký hiệu ngôi sao",

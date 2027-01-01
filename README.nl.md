@@ -6,6 +6,8 @@ Tabellen met de meest gebruikte Unicode-symbolen in 22 categorieën. Bij elk sym
 
 Op GitHub kun je een tabelcel niet met één klik kopiëren. Gebruik daarvoor [yestoolbox.com](https://yestoolbox.com/nl/symbols/), de site waarvoor deze lijst is gemaakt.
 
+[Codes van Unicode-symbolen](https://chowtind.github.io/unicode-symbols/nl/)
+
 | Categorie | Symbolen | Voorbeelden | Kopiëren met één klik |
 |---|---|---|---|
 | [Pijl symbolen](tables/arrows.md) | 97 | ← ↑ → ↓ ↔ ↕ ↖ ↗ ↘ ↙ | [Openen](https://yestoolbox.com/nl/symbols/arrows/) |

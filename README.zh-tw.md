@@ -6,6 +6,8 @@
 
 GitHub 的表格不能點一下就複製。想直接點選複製，請用 [yestoolbox.com](https://yestoolbox.com/zh-tw/symbols/)，這份清單就是為它整理的。
 
+[Unicode 符號代碼查詢](https://chowtind.github.io/unicode-symbols/zh-tw/)
+
 | 分類 | 數量 | 範例 | 點選複製 |
 |---|---|---|---|
 | [箭頭符號](tables/arrows.md) | 97 | ← ↑ → ↓ ↔ ↕ ↖ ↗ ↘ ↙ | [開啟](https://yestoolbox.com/zh-tw/symbols/arrows/) |

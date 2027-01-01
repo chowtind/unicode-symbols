@@ -24,6 +24,19 @@
   "windows": "Windows: con Bloc Num attivo, tieni premuto Alt e digita il numero sul tastierino numerico. I codici che iniziano con 0 usano Windows-1252, gli altri la tabella codici 437, quella di un sistema in inglese (Stati Uniti).",
   "mac": "Mac: premi Control + Comando + Spazio e cerca per nome.",
   "license": "Licenza",
+  "page": {
+    "heading": "Codici dei simboli Unicode",
+    "search": "Cerca per simbolo, nome inglese o codice",
+    "copied": "Copiato",
+    "none": "Nessun simbolo trovato",
+    "symbol": "Simbolo",
+    "name": "Nome",
+    "codepoint": "Punto di codice",
+    "download": "Scarica JSON e CSV da GitHub",
+    "all": "Tutti",
+    "intro": "Incolla un simbolo per sapere qual è, oppure scrivi un nome per trovarne il codice. Ogni riga riporta il nome ufficiale, il punto di codice, l’entità HTML, la notazione CSS e JavaScript e, se esiste, il codice Alt di Windows.",
+    "note": "Questo elenco viene da {site}, dove si possono copiare anche emoji e kaomoji."
+  },
   "categories": {
     "arrows": "Simboli frecce",
     "stars": "Simboli stella",

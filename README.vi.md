@@ -6,6 +6,8 @@ Bảng các ký hiệu Unicode hay dùng nhất, chia thành 22 nhóm. Mỗi ký
 
 Trên GitHub không thể bấm để sao chép ô trong bảng. Muốn bấm là sao chép, hãy dùng [yestoolbox.com](https://yestoolbox.com/vi/symbols/). Danh sách này được làm cho trang đó.
 
+[Mã ký hiệu Unicode](https://chowtind.github.io/unicode-symbols/vi/)
+
 | Nhóm | Số ký hiệu | Ví dụ | Bấm để sao chép |
 |---|---|---|---|
 | [Ký hiệu mũi tên](tables/arrows.md) | 97 | ← ↑ → ↓ ↔ ↕ ↖ ↗ ↘ ↙ | [Mở](https://yestoolbox.com/vi/symbols/arrows/) |

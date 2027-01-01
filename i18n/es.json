@@ -24,6 +24,19 @@
   "windows": "Windows: con Bloq Num activado, mantén pulsada la tecla Alt y escribe el número en el teclado numérico. Los códigos que empiezan por 0 usan Windows-1252 y los demás la página de códigos 437, la de un sistema en inglés (EE. UU.).",
   "mac": "Mac: pulsa Control + Comando + Espacio y busca por nombre.",
   "license": "Licencia",
+  "page": {
+    "heading": "Códigos de símbolos Unicode",
+    "search": "Busca por símbolo, nombre en inglés o código",
+    "copied": "Copiado",
+    "none": "No hay símbolos que coincidan",
+    "symbol": "Símbolo",
+    "name": "Nombre",
+    "codepoint": "Punto de código",
+    "download": "Descargar JSON y CSV en GitHub",
+    "all": "Todos",
+    "intro": "Pega un símbolo para saber cuál es o escribe un nombre para encontrar su código. Cada fila incluye el nombre oficial, el punto de código, la entidad HTML, los escapes de CSS y JavaScript y, si existe, el código Alt de Windows.",
+    "note": "Esta lista procede de {site}, donde también se pueden copiar emojis y kaomojis."
+  },
   "categories": {
     "arrows": "Símbolos de flechas",
     "stars": "Símbolos de estrellas",

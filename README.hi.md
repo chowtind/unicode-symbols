@@ -6,6 +6,8 @@
 
 GitHub की तालिका में क्लिक करके कॉपी नहीं किया जा सकता। क्लिक से कॉपी करने के लिए [yestoolbox.com](https://yestoolbox.com/hi/symbols/) खोलें। यह सूची उसी साइट के लिए बनाई गई है।
 
+[यूनिकोड चिह्नों के कोड](https://chowtind.github.io/unicode-symbols/hi/)
+
 | श्रेणी | चिह्न | उदाहरण | क्लिक से कॉपी |
 |---|---|---|---|
 | [तीर का निशान (Arrow)](tables/arrows.md) | 97 | ← ↑ → ↓ ↔ ↕ ↖ ↗ ↘ ↙ | [खोलें](https://yestoolbox.com/hi/symbols/arrows/) |

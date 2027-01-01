@@ -24,6 +24,19 @@
   "windows": "Windows: Num Lock açıkken Alt tuşunu basılı tutun ve sayıyı sayısal tuş takımından yazın. 0 ile başlayan kodlar Windows-1252, diğerleri 437 kod sayfasını kullanır ve İngilizce (ABD) sistemi esas alır.",
   "mac": "Mac: Control + Command + Boşluk tuşlarına basın ve ada göre arayın.",
   "license": "Lisans",
+  "page": {
+    "heading": "Unicode sembol kodları",
+    "search": "Sembol, İngilizce ad veya kod ile ara",
+    "copied": "Kopyalandı",
+    "none": "Eşleşen sembol yok",
+    "symbol": "Sembol",
+    "name": "Ad",
+    "codepoint": "Kod noktası",
+    "download": "JSON ve CSV dosyalarını GitHub’dan indir",
+    "all": "Tümü",
+    "intro": "Ne olduğunu görmek için bir sembol yapıştırın veya kodunu bulmak için adını yazın. Her satırda resmî ad, kod noktası, HTML varlığı, CSS ve JavaScript yazımı ve varsa Windows Alt kodu bulunur.",
+    "note": "Bu liste {site} sitesinden alınmıştır. Orada emoji ve kaomoji de kopyalanabilir."
+  },
   "categories": {
     "arrows": "Ok işareti sembolleri",
     "stars": "Yıldız sembolleri",

@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Codes für Unicode-Zeichen: HTML, CSS, JavaScript, Alt</title>
+<meta name="description" content="Ein Zeichen einfügen, um zu sehen, was es ist, oder einen Namen eingeben, um den Code zu finden. Jede Zeile enthält den offiziellen Namen, den Codepunkt, die HTML-Entität, die Schreibweise in CSS und JavaScript und, falls vorhanden, den Alt-Code für Windows.">
+<link rel="canonical" href="https://chowtind.github.io/unicode-symbols/de/">
+<link rel="alternate" hreflang="en" href="https://chowtind.github.io/unicode-symbols/">
+<link rel="alternate" hreflang="ar" href="https://chowtind.github.io/unicode-symbols/ar/">
+<link rel="alternate" hreflang="de" href="https://chowtind.github.io/unicode-symbols/de/">
+<link rel="alternate" hreflang="es" href="https://chowtind.github.io/unicode-symbols/es/">
+<link rel="alternate" hreflang="fr" href="https://chowtind.github.io/unicode-symbols/fr/">
+<link rel="alternate" hreflang="hi" href="https://chowtind.github.io/unicode-symbols/hi/">
+<link rel="alternate" hreflang="id" href="https://chowtind.github.io/unicode-symbols/id/">
+<link rel="alternate" hreflang="it" href="https://chowtind.github.io/unicode-symbols/it/">
+<link rel="alternate" hreflang="ja" href="https://chowtind.github.io/unicode-symbols/ja/">
+<link rel="alternate" hreflang="ko" href="https://chowtind.github.io/unicode-symbols/ko/">
+<link rel="alternate" hreflang="nl" href="https://chowtind.github.io/unicode-symbols/nl/">
+<link rel="alternate" hreflang="pl" href="https://chowtind.github.io/unicode-symbols/pl/">
+<link rel="alternate" hreflang="pt" href="https://chowtind.github.io/unicode-symbols/pt/">
+<link rel="alternate" hreflang="ru" href="https://chowtind.github.io/unicode-symbols/ru/">
+<link rel="alternate" hreflang="th" href="https://chowtind.github.io/unicode-symbols/th/">
+<link rel="alternate" hreflang="tr" href="https://chowtind.github.io/unicode-symbols/tr/">
+<link rel="alternate" hreflang="uk" href="https://chowtind.github.io/unicode-symbols/uk/">
+<link rel="alternate" hreflang="vi" href="https://chowtind.github.io/unicode-symbols/vi/">
+<link rel="alternate" hreflang="zh-Hans" href="https://chowtind.github.io/unicode-symbols/zh-cn/">
+<link rel="alternate" hreflang="zh-Hant" href="https://chowtind.github.io/unicode-symbols/zh-tw/">
+<link rel="alternate" hreflang="x-default" href="https://chowtind.github.io/unicode-symbols/">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<main>
+<h1>Codes für Unicode-Zeichen</h1>
+<p>Ein Zeichen einfügen, um zu sehen, was es ist, oder einen Namen eingeben, um den Code zu finden. Jede Zeile enthält den offiziellen Namen, den Codepunkt, die HTML-Entität, die Schreibweise in CSS und JavaScript und, falls vorhanden, den Alt-Code für Windows.</p>
+<p>Die Liste stammt von <a href="https://yestoolbox.com/de/symbols/">yestoolbox.com</a>. Dort lassen sich auch Emojis und Kaomojis kopieren.</p>
+<form id="filter" role="search">
+<input type="search" id="q" placeholder="Nach Zeichen, englischem Namen oder Code suchen" aria-label="Nach Zeichen, englischem Namen oder Code suchen" autocomplete="off">
+<select id="c" aria-label="Alle"><option value="">Alle</option><option value="arrows">Pfeil-Symbole</option><option value="stars">Stern-Symbole</option><option value="hearts">Herz-Symbole</option><option value="check-marks">Haken- und Häkchen-Symbole</option><option value="math">Mathematische Zeichen</option><option value="numbers">Eingekreiste Zahlen und Zahlen-Symbole</option><option value="bullets">Aufzählungszeichen</option><option value="music">Musiknoten und Musik-Symbole</option><option value="currency">Währungssymbole</option><option value="brackets">Klammern</option><option value="greek">Griechische Buchstaben</option><option value="quotation-marks">Anführungszeichen</option><option value="punctuation">Satzzeichen</option><option value="triangles">Dreieck-Symbole</option><option value="squares">Quadrat-Symbole</option><option value="circles">Kreis-Symbole</option><option value="lines">Striche und Linien</option><option value="gender">Weiblich- und Männlich-Zeichen</option><option value="zodiac">Sternzeichen-Symbole</option><option value="flowers">Blumen-Symbole</option><option value="crosses">Kreuz-Symbole</option><option value="japanese-letters">Japanische Zeichen</option></select>
+<output id="n"></output>
+</form>
+<div class="wrap"><table><thead><tr><th scope=col>Zeichen</th><th scope=col>Name</th><th scope=col>Codepunkt</th><th scope=col>HTML</th><th scope=col>CSS</th><th scope=col>JavaScript</th><th scope=col>Windows</th></tr></thead><tbody id="rows"></tbody></table></div>
+<p id="none" hidden>Kein passendes Zeichen</p>
+<h2>Die Codes verwenden</h2>
+<ul><li>HTML: die Entität einfügen, zum Beispiel <code>&amp;rarr;</code>.</li><li>CSS: <code>content: "\2192";</code>. Folgt ein Buchstabe oder eine Ziffer, gehört ein Leerzeichen hinter den Code.</li><li>JavaScript: <code>"\u2192"</code>.</li><li>Windows: Num-Taste einschalten, Alt gedrückt halten und die Zahl auf dem Ziffernblock eingeben. Codes mit führender 0 nutzen Windows-1252, die anderen Codepage 437, also ein System in Englisch (USA).</li><li>Mac: Control + Command + Leertaste drücken und nach dem Namen suchen.</li></ul>
+<p>Die Namen in den Tabellen sind die offiziellen englischen Unicode-Namen. <a href="https://github.com/chowtind/unicode-symbols">JSON und CSV auf GitHub herunterladen</a></p>
+</main>
+<footer><ul><li><a href="../" lang="en">English</a></li><li><a href="../ar/" lang="ar">العربية</a></li><li><a href="../de/" lang="de" aria-current=page>Deutsch</a></li><li><a href="../es/" lang="es">Español</a></li><li><a href="../fr/" lang="fr">Français</a></li><li><a href="../hi/" lang="hi">हिन्दी</a></li><li><a href="../id/" lang="id">Bahasa Indonesia</a></li><li><a href="../it/" lang="it">Italiano</a></li><li><a href="../ja/" lang="ja">日本語</a></li><li><a href="../ko/" lang="ko">한국어</a></li><li><a href="../nl/" lang="nl">Nederlands</a></li><li><a href="../pl/" lang="pl">Polski</a></li><li><a href="../pt/" lang="pt">Português</a></li><li><a href="../ru/" lang="ru">Русский</a></li><li><a href="../th/" lang="th">ไทย</a></li><li><a href="../tr/" lang="tr">Türkçe</a></li><li><a href="../uk/" lang="uk">Українська</a></li><li><a href="../vi/" lang="vi">Tiếng Việt</a></li><li><a href="../zh-cn/" lang="zh-Hans">简体中文</a></li><li><a href="../zh-tw/" lang="zh-Hant">繁體中文</a></li></ul></footer>
+<div id="toast" role="status" data-text="Kopiert"></div>
+<script src="../app.js" data-json="../symbols.json"></script>
+</body>
+</html>

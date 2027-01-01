@@ -6,6 +6,8 @@
 
 GitHub 표는 클릭해서 복사할 수 없습니다. 클릭해서 복사하려면 [yestoolbox.com](https://yestoolbox.com/ko/symbols/) 를 이용하세요. 이 목록은 그 사이트를 위해 만들었습니다.
 
+[유니코드 기호 코드 검색](https://chowtind.github.io/unicode-symbols/ko/)
+
 | 분류 | 개수 | 예시 | 클릭해서 복사 |
 |---|---|---|---|
 | [화살표 기호](tables/arrows.md) | 97 | ← ↑ → ↓ ↔ ↕ ↖ ↗ ↘ ↙ | [열기](https://yestoolbox.com/ko/symbols/arrows/) |

@@ -6,6 +6,8 @@
 
 GitHub の表はクリックでコピーできません。クリックでコピーしたいときは [yestoolbox.com](https://yestoolbox.com/ja/symbols/) を使ってください。この一覧はそのサイトのために作りました。
 
+[Unicode 記号のコード検索](https://chowtind.github.io/unicode-symbols/ja/)
+
 | 分類 | 数 | 例 | クリックでコピー |
 |---|---|---|---|
 | [矢印記号](tables/arrows.md) | 97 | ← ↑ → ↓ ↔ ↕ ↖ ↗ ↘ ↙ | [開く](https://yestoolbox.com/ja/symbols/arrows/) |

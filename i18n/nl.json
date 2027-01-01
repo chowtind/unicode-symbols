@@ -24,6 +24,19 @@
   "windows": "Windows: zet Num Lock aan, houd Alt ingedrukt en typ het getal op het numerieke toetsenblok. Codes die met 0 beginnen gebruiken Windows-1252, de andere codetabel 437, dus een systeem in het Engels (VS).",
   "mac": "Mac: druk op Control + Command + spatie en zoek op naam.",
   "license": "Licentie",
+  "page": {
+    "heading": "Codes van Unicode-symbolen",
+    "search": "Zoek op symbool, Engelse naam of code",
+    "copied": "Gekopieerd",
+    "none": "Geen symbool gevonden",
+    "symbol": "Symbool",
+    "name": "Naam",
+    "codepoint": "Codepunt",
+    "download": "JSON en CSV downloaden op GitHub",
+    "all": "Alle",
+    "intro": "Plak een symbool om te zien wat het is, of typ een naam om de code te vinden. Elke rij geeft de officiële naam, het codepunt, de HTML-entiteit, de notatie voor CSS en JavaScript en, als die bestaat, de Alt-code voor Windows.",
+    "note": "Deze lijst komt van {site}. Daar kun je ook emoji en kaomoji kopiëren."
+  },
   "categories": {
     "arrows": "Pijl symbolen",
     "stars": "Ster symbolen",

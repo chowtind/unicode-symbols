@@ -8,6 +8,8 @@ Tables of the Unicode symbols people copy most often, sorted into 22 categories.
 
 GitHub has no copy button for table cells. To copy symbols by clicking them, use [yestoolbox.com/symbols](https://yestoolbox.com/symbols/), the site this list was made for.
 
+To look up a code by symbol or name, use the [searchable table](https://chowtind.github.io/unicode-symbols/).
+
 <!-- index -->
 
 | Category | Symbols | Examples |
@@ -61,7 +63,7 @@ Some symbols, such as ❤ and ✔, have a text form and an emoji form. Append U+
 
 ## Changing the list
 
-Edit `data/groups.json`, then run `python3 build.py`. It needs Python 3.9 or later and no packages. The translated READMEs come from `i18n/`, one file per language. Pull requests with missing symbols, new languages or better translations are welcome.
+Edit `data/groups.json`, then run `python3 build.py`. It needs Python 3.9 or later and no packages. The translated READMEs and the pages in `docs/` come from `i18n/`, one file per language. Pull requests with missing symbols, new languages or better translations are welcome.
 
 ## License
 

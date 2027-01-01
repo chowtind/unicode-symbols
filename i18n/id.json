@@ -24,6 +24,19 @@
   "windows": "Windows: nyalakan Num Lock, tahan Alt, lalu ketik angkanya di papan angka. Kode yang diawali 0 memakai Windows-1252, yang lain memakai code page 437, yaitu sistem berbahasa Inggris (AS).",
   "mac": "Mac: tekan Control + Command + Spasi lalu cari berdasarkan nama.",
   "license": "Lisensi",
+  "page": {
+    "heading": "Kode simbol Unicode",
+    "search": "Cari simbol, nama Inggris, atau kode",
+    "copied": "Tersalin",
+    "none": "Tidak ada simbol yang cocok",
+    "symbol": "Simbol",
+    "name": "Nama",
+    "codepoint": "Titik kode",
+    "download": "Unduh JSON dan CSV di GitHub",
+    "all": "Semua",
+    "intro": "Tempel simbol untuk mengetahui namanya, atau ketik nama untuk mencari kodenya. Setiap baris berisi nama resmi, titik kode, entitas HTML, penulisan CSS dan JavaScript, serta kode Alt Windows jika ada.",
+    "note": "Daftar ini berasal dari {site}. Di sana emoji dan kaomoji juga bisa disalin."
+  },
   "categories": {
     "arrows": "Simbol panah",
     "stars": "Simbol bintang",

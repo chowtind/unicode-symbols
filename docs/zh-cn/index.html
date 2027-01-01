@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Unicode 符号代码查询: HTML, CSS, JavaScript, Alt</title>
+<meta name="description" content="输入符号可以查出它是什么，输入名称可以找到代码。每个符号都列出官方名称、码位、HTML 实体、CSS 和 JavaScript 写法，有 Windows Alt 码的也一并列出。">
+<link rel="canonical" href="https://chowtind.github.io/unicode-symbols/zh-cn/">
+<link rel="alternate" hreflang="en" href="https://chowtind.github.io/unicode-symbols/">
+<link rel="alternate" hreflang="ar" href="https://chowtind.github.io/unicode-symbols/ar/">
+<link rel="alternate" hreflang="de" href="https://chowtind.github.io/unicode-symbols/de/">
+<link rel="alternate" hreflang="es" href="https://chowtind.github.io/unicode-symbols/es/">
+<link rel="alternate" hreflang="fr" href="https://chowtind.github.io/unicode-symbols/fr/">
+<link rel="alternate" hreflang="hi" href="https://chowtind.github.io/unicode-symbols/hi/">
+<link rel="alternate" hreflang="id" href="https://chowtind.github.io/unicode-symbols/id/">
+<link rel="alternate" hreflang="it" href="https://chowtind.github.io/unicode-symbols/it/">
+<link rel="alternate" hreflang="ja" href="https://chowtind.github.io/unicode-symbols/ja/">
+<link rel="alternate" hreflang="ko" href="https://chowtind.github.io/unicode-symbols/ko/">
+<link rel="alternate" hreflang="nl" href="https://chowtind.github.io/unicode-symbols/nl/">
+<link rel="alternate" hreflang="pl" href="https://chowtind.github.io/unicode-symbols/pl/">
+<link rel="alternate" hreflang="pt" href="https://chowtind.github.io/unicode-symbols/pt/">
+<link rel="alternate" hreflang="ru" href="https://chowtind.github.io/unicode-symbols/ru/">
+<link rel="alternate" hreflang="th" href="https://chowtind.github.io/unicode-symbols/th/">
+<link rel="alternate" hreflang="tr" href="https://chowtind.github.io/unicode-symbols/tr/">
+<link rel="alternate" hreflang="uk" href="https://chowtind.github.io/unicode-symbols/uk/">
+<link rel="alternate" hreflang="vi" href="https://chowtind.github.io/unicode-symbols/vi/">
+<link rel="alternate" hreflang="zh-Hans" href="https://chowtind.github.io/unicode-symbols/zh-cn/">
+<link rel="alternate" hreflang="zh-Hant" href="https://chowtind.github.io/unicode-symbols/zh-tw/">
+<link rel="alternate" hreflang="x-default" href="https://chowtind.github.io/unicode-symbols/">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<main>
+<h1>Unicode 符号代码查询</h1>
+<p>输入符号可以查出它是什么，输入名称可以找到代码。每个符号都列出官方名称、码位、HTML 实体、CSS 和 JavaScript 写法，有 Windows Alt 码的也一并列出。</p>
+<p>这份清单来自 <a href="https://yestoolbox.com/zh-cn/symbols/">yestoolbox.com</a>，那里还能复制 emoji 和颜文字。</p>
+<form id="filter" role="search">
+<input type="search" id="q" placeholder="输入符号、英文名称或代码" aria-label="输入符号、英文名称或代码" autocomplete="off">
+<select id="c" aria-label="全部"><option value="">全部</option><option value="arrows">箭头符号</option><option value="stars">星星符号</option><option value="hearts">爱心符号</option><option value="check-marks">打勾符号</option><option value="math">数学符号</option><option value="numbers">数字符号</option><option value="bullets">点点符号</option><option value="music">音符符号</option><option value="currency">货币符号</option><option value="brackets">括号符号</option><option value="greek">希腊字母</option><option value="quotation-marks">引号</option><option value="punctuation">标点符号</option><option value="triangles">三角形符号</option><option value="squares">方形符号</option><option value="circles">圆形符号</option><option value="lines">直线符号</option><option value="gender">男女符号</option><option value="zodiac">星座符号</option><option value="flowers">花符号</option><option value="crosses">十字架符号</option><option value="japanese-letters">日文字母</option></select>
+<output id="n"></output>
+</form>
+<div class="wrap"><table><thead><tr><th scope=col>符号</th><th scope=col>名称</th><th scope=col>码位</th><th scope=col>HTML</th><th scope=col>CSS</th><th scope=col>JavaScript</th><th scope=col>Windows</th></tr></thead><tbody id="rows"></tbody></table></div>
+<p id="none" hidden>没有符合的符号</p>
+<h2>怎么使用这些代码</h2>
+<ul><li>HTML：直接粘贴实体，例如 <code>&amp;rarr;</code>。</li><li>CSS：<code>content: "\2192";</code>。后面接字母或数字时，代码后要加一个空格。</li><li>JavaScript：<code>"\u2192"</code>。</li><li>Windows：打开 Num Lock，按住 Alt，用数字小键盘输入数字。以 0 开头的是 Windows-1252 编码，其他是 437 代码页，以英文（美国）系统为准。</li><li>Mac：按 Control + Command + 空格，用名称搜索。</li></ul>
+<p>表格里的符号名称是 Unicode 的英文官方名称。 <a href="https://github.com/chowtind/unicode-symbols">在 GitHub 下载 JSON 和 CSV</a></p>
+</main>
+<footer><ul><li><a href="../" lang="en">English</a></li><li><a href="../ar/" lang="ar">العربية</a></li><li><a href="../de/" lang="de">Deutsch</a></li><li><a href="../es/" lang="es">Español</a></li><li><a href="../fr/" lang="fr">Français</a></li><li><a href="../hi/" lang="hi">हिन्दी</a></li><li><a href="../id/" lang="id">Bahasa Indonesia</a></li><li><a href="../it/" lang="it">Italiano</a></li><li><a href="../ja/" lang="ja">日本語</a></li><li><a href="../ko/" lang="ko">한국어</a></li><li><a href="../nl/" lang="nl">Nederlands</a></li><li><a href="../pl/" lang="pl">Polski</a></li><li><a href="../pt/" lang="pt">Português</a></li><li><a href="../ru/" lang="ru">Русский</a></li><li><a href="../th/" lang="th">ไทย</a></li><li><a href="../tr/" lang="tr">Türkçe</a></li><li><a href="../uk/" lang="uk">Українська</a></li><li><a href="../vi/" lang="vi">Tiếng Việt</a></li><li><a href="../zh-cn/" lang="zh-Hans" aria-current=page>简体中文</a></li><li><a href="../zh-tw/" lang="zh-Hant">繁體中文</a></li></ul></footer>
+<div id="toast" role="status" data-text="已复制"></div>
+<script src="../app.js" data-json="../symbols.json"></script>
+</body>
+</html>

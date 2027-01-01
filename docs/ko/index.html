@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>유니코드 기호 코드 검색: HTML, CSS, JavaScript, Alt</title>
+<meta name="description" content="기호를 넣으면 무엇인지, 이름을 넣으면 코드를 찾을 수 있습니다. 공식 이름, 코드 포인트, HTML 엔티티, CSS와 JavaScript 표기를 적었고 Windows Alt 코드가 있으면 함께 적었습니다.">
+<link rel="canonical" href="https://chowtind.github.io/unicode-symbols/ko/">
+<link rel="alternate" hreflang="en" href="https://chowtind.github.io/unicode-symbols/">
+<link rel="alternate" hreflang="ar" href="https://chowtind.github.io/unicode-symbols/ar/">
+<link rel="alternate" hreflang="de" href="https://chowtind.github.io/unicode-symbols/de/">
+<link rel="alternate" hreflang="es" href="https://chowtind.github.io/unicode-symbols/es/">
+<link rel="alternate" hreflang="fr" href="https://chowtind.github.io/unicode-symbols/fr/">
+<link rel="alternate" hreflang="hi" href="https://chowtind.github.io/unicode-symbols/hi/">
+<link rel="alternate" hreflang="id" href="https://chowtind.github.io/unicode-symbols/id/">
+<link rel="alternate" hreflang="it" href="https://chowtind.github.io/unicode-symbols/it/">
+<link rel="alternate" hreflang="ja" href="https://chowtind.github.io/unicode-symbols/ja/">
+<link rel="alternate" hreflang="ko" href="https://chowtind.github.io/unicode-symbols/ko/">
+<link rel="alternate" hreflang="nl" href="https://chowtind.github.io/unicode-symbols/nl/">
+<link rel="alternate" hreflang="pl" href="https://chowtind.github.io/unicode-symbols/pl/">
+<link rel="alternate" hreflang="pt" href="https://chowtind.github.io/unicode-symbols/pt/">
+<link rel="alternate" hreflang="ru" href="https://chowtind.github.io/unicode-symbols/ru/">
+<link rel="alternate" hreflang="th" href="https://chowtind.github.io/unicode-symbols/th/">
+<link rel="alternate" hreflang="tr" href="https://chowtind.github.io/unicode-symbols/tr/">
+<link rel="alternate" hreflang="uk" href="https://chowtind.github.io/unicode-symbols/uk/">
+<link rel="alternate" hreflang="vi" href="https://chowtind.github.io/unicode-symbols/vi/">
+<link rel="alternate" hreflang="zh-Hans" href="https://chowtind.github.io/unicode-symbols/zh-cn/">
+<link rel="alternate" hreflang="zh-Hant" href="https://chowtind.github.io/unicode-symbols/zh-tw/">
+<link rel="alternate" hreflang="x-default" href="https://chowtind.github.io/unicode-symbols/">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<main>
+<h1>유니코드 기호 코드 검색</h1>
+<p>기호를 넣으면 무엇인지, 이름을 넣으면 코드를 찾을 수 있습니다. 공식 이름, 코드 포인트, HTML 엔티티, CSS와 JavaScript 표기를 적었고 Windows Alt 코드가 있으면 함께 적었습니다.</p>
+<p>이 목록은 <a href="https://yestoolbox.com/ko/symbols/">yestoolbox.com</a> 의 데이터입니다. 이모지와 카오모지도 그곳에서 복사할 수 있습니다.</p>
+<form id="filter" role="search">
+<input type="search" id="q" placeholder="기호, 영어 이름, 코드로 검색" aria-label="기호, 영어 이름, 코드로 검색" autocomplete="off">
+<select id="c" aria-label="전체"><option value="">전체</option><option value="arrows">화살표 기호</option><option value="stars">별 특수문자</option><option value="hearts">하트 특수문자</option><option value="check-marks">체크 표시</option><option value="math">수학 기호</option><option value="numbers">숫자 기호</option><option value="bullets">점 기호</option><option value="music">음표 기호</option><option value="currency">화폐 기호</option><option value="brackets">괄호 특수문자</option><option value="greek">그리스 문자</option><option value="quotation-marks">따옴표</option><option value="punctuation">문장 부호</option><option value="triangles">삼각형 기호</option><option value="squares">네모 기호</option><option value="circles">동그라미 기호</option><option value="lines">선 기호</option><option value="gender">성별 기호</option><option value="zodiac">별자리 기호</option><option value="flowers">꽃 기호</option><option value="crosses">십자가 기호</option><option value="japanese-letters">히라가나·가타카나</option></select>
+<output id="n"></output>
+</form>
+<div class="wrap"><table><thead><tr><th scope=col>기호</th><th scope=col>이름</th><th scope=col>코드 포인트</th><th scope=col>HTML</th><th scope=col>CSS</th><th scope=col>JavaScript</th><th scope=col>Windows</th></tr></thead><tbody id="rows"></tbody></table></div>
+<p id="none" hidden>맞는 기호가 없습니다</p>
+<h2>코드 사용법</h2>
+<ul><li>HTML: <code>&amp;rarr;</code> 처럼 엔티티를 그대로 붙여 넣습니다.</li><li>CSS: <code>content: "\2192";</code>. 바로 뒤에 글자나 숫자가 오면 코드 뒤에 공백을 하나 넣습니다.</li><li>JavaScript: <code>"\u2192"</code>.</li><li>Windows: Num Lock을 켜고 Alt를 누른 채 숫자 키패드로 숫자를 입력합니다. 0으로 시작하는 코드는 Windows-1252, 나머지는 코드 페이지 437이며 영어(미국) 시스템 기준입니다.</li><li>Mac: Control + Command + 스페이스를 누르고 이름으로 검색합니다.</li></ul>
+<p>표의 기호 이름은 유니코드 공식 영어 이름입니다. <a href="https://github.com/chowtind/unicode-symbols">GitHub에서 JSON과 CSV 내려받기</a></p>
+</main>
+<footer><ul><li><a href="../" lang="en">English</a></li><li><a href="../ar/" lang="ar">العربية</a></li><li><a href="../de/" lang="de">Deutsch</a></li><li><a href="../es/" lang="es">Español</a></li><li><a href="../fr/" lang="fr">Français</a></li><li><a href="../hi/" lang="hi">हिन्दी</a></li><li><a href="../id/" lang="id">Bahasa Indonesia</a></li><li><a href="../it/" lang="it">Italiano</a></li><li><a href="../ja/" lang="ja">日本語</a></li><li><a href="../ko/" lang="ko" aria-current=page>한국어</a></li><li><a href="../nl/" lang="nl">Nederlands</a></li><li><a href="../pl/" lang="pl">Polski</a></li><li><a href="../pt/" lang="pt">Português</a></li><li><a href="../ru/" lang="ru">Русский</a></li><li><a href="../th/" lang="th">ไทย</a></li><li><a href="../tr/" lang="tr">Türkçe</a></li><li><a href="../uk/" lang="uk">Українська</a></li><li><a href="../vi/" lang="vi">Tiếng Việt</a></li><li><a href="../zh-cn/" lang="zh-Hans">简体中文</a></li><li><a href="../zh-tw/" lang="zh-Hant">繁體中文</a></li></ul></footer>
+<div id="toast" role="status" data-text="복사했습니다"></div>
+<script src="../app.js" data-json="../symbols.json"></script>
+</body>
+</html>

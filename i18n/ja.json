@@ -24,6 +24,19 @@
   "windows": "Windows：Num Lock をオンにし、Alt を押しながらテンキーで数字を入力します。0 で始まるものは Windows-1252、それ以外はコードページ 437 で、英語（米国）の環境を前提にしています。",
   "mac": "Mac：Control + Command + スペースを押し、名前で検索します。",
   "license": "ライセンス",
+  "page": {
+    "heading": "Unicode 記号のコード検索",
+    "search": "記号、英語名、コードで検索",
+    "copied": "コピーしました",
+    "none": "該当する記号はありません",
+    "symbol": "記号",
+    "name": "名前",
+    "codepoint": "コードポイント",
+    "download": "JSON と CSV を GitHub でダウンロード",
+    "all": "すべて",
+    "intro": "記号を入力すると正体が分かり、名前を入力するとコードが見つかります。正式名称、コードポイント、HTML 実体参照、CSS と JavaScript の書き方を載せ、Windows の Alt コードがあるものはそれも載せています。",
+    "note": "この一覧は {site} のデータをもとにしています。絵文字や顔文字のコピーもそちらでできます。"
+  },
   "categories": {
     "arrows": "矢印記号",
     "stars": "星マーク・星絵文字",

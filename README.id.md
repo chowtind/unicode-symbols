@@ -6,6 +6,8 @@ Tabel simbol Unicode yang paling sering dipakai, dibagi dalam 22 kategori. Setia
 
 Sel tabel di GitHub tidak bisa disalin dengan sekali klik. Untuk menyalin simbol dengan klik, pakai [yestoolbox.com](https://yestoolbox.com/id/symbols/). Daftar ini dibuat untuk situs tersebut.
 
+[Kode simbol Unicode](https://chowtind.github.io/unicode-symbols/id/)
+
 | Kategori | Simbol | Contoh | Salin dengan klik |
 |---|---|---|---|
 | [Simbol panah](tables/arrows.md) | 97 | ← ↑ → ↓ ↔ ↕ ↖ ↗ ↘ ↙ | [Buka](https://yestoolbox.com/id/symbols/arrows/) |
